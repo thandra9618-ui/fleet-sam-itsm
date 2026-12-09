@@ -1,0 +1,7 @@
+contract_id,product_code,name,metric,entitled,consumed,headroom,shortfall,exposure_eur,reclaimable,recommended_qty,unit_cost_eur,renewal_date,days_to_renewal,renewal_delta_eur,active_on_eos_version
+C-HLX-2026,HLX,Helix Linux Support,per_host,2500,2412.00,88.00,0.00,0.0000,227,2295,350.00,2026-12-31,31,71750.00,555
+C-ORB-2026,ORB,Orbit Monitoring Agent,per_host,2600,2412.00,188.00,0.00,0.0000,227,2295,180.00,2027-01-31,62,54900.00,0
+C-VDB-2025,VDB,Vectra DB Enterprise,per_core,995,1066.00,-71.00,71.00,674500.0000,0,1120,9500.00,2027-02-28,90,-1187500.00,27
+C-QIDE-2026,QIDE,Quill IDE Pro,named_user,1000,994.00,6.00,0.00,0.0000,354,672,499.00,2027-03-31,121,163672.00,0
+C-CNF-2026,CNF,Conflux Wiki,named_user,1850,1800.00,50.00,0.00,0.0000,112,1773,72.00,2027-04-30,151,5544.00,0
+C-ATL-2025,ATL,Atlas Analytics Server,per_host,292,287.00,5.00,0.00,0.0000,48,251,2400.00,2027-05-31,182,98400.00,93

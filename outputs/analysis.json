@@ -1,0 +1,735 @@
+{
+  "licence_position": [
+    {
+      "contract_id": "C-HLX-2026",
+      "product_code": "HLX",
+      "name": "Helix Linux Support",
+      "metric": "per_host",
+      "entitled": 2500.0,
+      "consumed": 2412.0,
+      "headroom": 88.0,
+      "shortfall": 0.0,
+      "exposure_eur": 0.0,
+      "reclaimable": 227.0,
+      "recommended_qty": 2295.0,
+      "unit_cost_eur": 350.0,
+      "renewal_date": "2026-12-31",
+      "days_to_renewal": 31.0,
+      "renewal_delta_eur": 71750.0,
+      "active_on_eos_version": 555.0,
+      "action": "Reclaim, then renew at recommended quantity"
+    },
+    {
+      "contract_id": "C-ORB-2026",
+      "product_code": "ORB",
+      "name": "Orbit Monitoring Agent",
+      "metric": "per_host",
+      "entitled": 2600.0,
+      "consumed": 2412.0,
+      "headroom": 188.0,
+      "shortfall": 0.0,
+      "exposure_eur": 0.0,
+      "reclaimable": 227.0,
+      "recommended_qty": 2295.0,
+      "unit_cost_eur": 180.0,
+      "renewal_date": "2027-01-31",
+      "days_to_renewal": 62.0,
+      "renewal_delta_eur": 54900.0,
+      "active_on_eos_version": 0.0,
+      "action": "Reclaim, then renew at recommended quantity"
+    },
+    {
+      "contract_id": "C-VDB-2025",
+      "product_code": "VDB",
+      "name": "Vectra DB Enterprise",
+      "metric": "per_core",
+      "entitled": 995.0,
+      "consumed": 1066.0,
+      "headroom": -71.0,
+      "shortfall": 71.0,
+      "exposure_eur": 674500.0,
+      "reclaimable": 0.0,
+      "recommended_qty": 1120.0,
+      "unit_cost_eur": 9500.0,
+      "renewal_date": "2027-02-28",
+      "days_to_renewal": 90.0,
+      "renewal_delta_eur": -1187500.0,
+      "active_on_eos_version": 27.0,
+      "action": "True-up / negotiate before renewal (under-licensed)"
+    },
+    {
+      "contract_id": "C-QIDE-2026",
+      "product_code": "QIDE",
+      "name": "Quill IDE Pro",
+      "metric": "named_user",
+      "entitled": 1000.0,
+      "consumed": 994.0,
+      "headroom": 6.0,
+      "shortfall": 0.0,
+      "exposure_eur": 0.0,
+      "reclaimable": 354.0,
+      "recommended_qty": 672.0,
+      "unit_cost_eur": 499.0,
+      "renewal_date": "2027-03-31",
+      "days_to_renewal": 121.0,
+      "renewal_delta_eur": 163672.0,
+      "active_on_eos_version": 0.0,
+      "action": "Reclaim, then renew at recommended quantity"
+    },
+    {
+      "contract_id": "C-CNF-2026",
+      "product_code": "CNF",
+      "name": "Conflux Wiki",
+      "metric": "named_user",
+      "entitled": 1850.0,
+      "consumed": 1800.0,
+      "headroom": 50.0,
+      "shortfall": 0.0,
+      "exposure_eur": 0.0,
+      "reclaimable": 112.0,
+      "recommended_qty": 1773.0,
+      "unit_cost_eur": 72.0,
+      "renewal_date": "2027-04-30",
+      "days_to_renewal": 151.0,
+      "renewal_delta_eur": 5544.0,
+      "active_on_eos_version": 0.0,
+      "action": "Reclaim, then renew at recommended quantity"
+    },
+    {
+      "contract_id": "C-ATL-2025",
+      "product_code": "ATL",
+      "name": "Atlas Analytics Server",
+      "metric": "per_host",
+      "entitled": 292.0,
+      "consumed": 287.0,
+      "headroom": 5.0,
+      "shortfall": 0.0,
+      "exposure_eur": 0.0,
+      "reclaimable": 48.0,
+      "recommended_qty": 251.0,
+      "unit_cost_eur": 2400.0,
+      "renewal_date": "2027-05-31",
+      "days_to_renewal": 182.0,
+      "renewal_delta_eur": 98400.0,
+      "active_on_eos_version": 93.0,
+      "action": "Reclaim, then renew at recommended quantity"
+    }
+  ],
+  "reclaim": [
+    {
+      "product_code": "QIDE",
+      "reason": "inactive",
+      "seats": 291.0,
+      "annual_value_eur": 145209.0
+    },
+    {
+      "product_code": "HLX",
+      "reason": "decommissioned host",
+      "seats": 227.0,
+      "annual_value_eur": 79450.0
+    },
+    {
+      "product_code": "ATL",
+      "reason": "decommissioned host",
+      "seats": 29.0,
+      "annual_value_eur": 69600.0
+    },
+    {
+      "product_code": "ATL",
+      "reason": "installed, unused",
+      "seats": 19.0,
+      "annual_value_eur": 45600.0
+    },
+    {
+      "product_code": "ORB",
+      "reason": "decommissioned host",
+      "seats": 227.0,
+      "annual_value_eur": 40860.0
+    },
+    {
+      "product_code": "QIDE",
+      "reason": "leaver",
+      "seats": 63.0,
+      "annual_value_eur": 31437.0
+    },
+    {
+      "product_code": "CNF",
+      "reason": "leaver",
+      "seats": 112.0,
+      "annual_value_eur": 8064.0
+    }
+  ],
+  "vdb_trend": [
+    {
+      "month": "2025-12",
+      "licensed_cores": 956.0,
+      "entitled": 995.0
+    },
+    {
+      "month": "2026-01",
+      "licensed_cores": 948.0,
+      "entitled": 995.0
+    },
+    {
+      "month": "2026-02",
+      "licensed_cores": 938.0,
+      "entitled": 995.0
+    },
+    {
+      "month": "2026-03",
+      "licensed_cores": 936.0,
+      "entitled": 995.0
+    },
+    {
+      "month": "2026-04",
+      "licensed_cores": 908.0,
+      "entitled": 995.0
+    },
+    {
+      "month": "2026-05",
+      "licensed_cores": 908.0,
+      "entitled": 995.0
+    },
+    {
+      "month": "2026-06",
+      "licensed_cores": 902.0,
+      "entitled": 995.0
+    },
+    {
+      "month": "2026-07",
+      "licensed_cores": 1090.0,
+      "entitled": 995.0
+    },
+    {
+      "month": "2026-08",
+      "licensed_cores": 1090.0,
+      "entitled": 995.0
+    },
+    {
+      "month": "2026-09",
+      "licensed_cores": 1082.0,
+      "entitled": 995.0
+    },
+    {
+      "month": "2026-10",
+      "licensed_cores": 1074.0,
+      "entitled": 995.0
+    },
+    {
+      "month": "2026-11",
+      "licensed_cores": 1066.0,
+      "entitled": 995.0
+    }
+  ],
+  "change_model": {
+    "n": 5201,
+    "overall_cfr": 0.07537012113055182,
+    "terms": [
+      {
+        "factor": "type=emergency",
+        "odds_ratio": 14.7,
+        "ci_low": 10.54,
+        "ci_high": 20.51,
+        "p_value": 1.9121483526699796e-56
+      },
+      {
+        "factor": "type=normal",
+        "odds_ratio": 3.8,
+        "ci_low": 2.9,
+        "ci_high": 4.99,
+        "p_value": 6.768165258533349e-22
+      },
+      {
+        "factor": "size=large",
+        "odds_ratio": 3.37,
+        "ci_low": 2.48,
+        "ci_high": 4.58,
+        "p_value": 1.0956685370266525e-14
+      },
+      {
+        "factor": "size=medium",
+        "odds_ratio": 1.57,
+        "ci_low": 1.23,
+        "ci_high": 2.01,
+        "p_value": 0.0003561735651412724
+      },
+      {
+        "factor": "peer_reviewed",
+        "odds_ratio": 0.38,
+        "ci_low": 0.29,
+        "ci_high": 0.5,
+        "p_value": 1.0241191786505259e-11
+      },
+      {
+        "factor": "friday_late",
+        "odds_ratio": 1.82,
+        "ci_low": 1.19,
+        "ci_high": 2.78,
+        "p_value": 0.005961495755937397
+      }
+    ],
+    "by_type_review": [
+      {
+        "change_type": "emergency",
+        "peer_reviewed": 0,
+        "cfr": 0.4716981132075472,
+        "changes": 159
+      },
+      {
+        "change_type": "emergency",
+        "peer_reviewed": 1,
+        "cfr": 0.25853658536585367,
+        "changes": 205
+      },
+      {
+        "change_type": "normal",
+        "peer_reviewed": 0,
+        "cfr": 0.16666666666666666,
+        "changes": 156
+      },
+      {
+        "change_type": "normal",
+        "peer_reviewed": 1,
+        "cfr": 0.08846584546472565,
+        "changes": 1786
+      },
+      {
+        "change_type": "standard",
+        "peer_reviewed": 0,
+        "cfr": 0.0794392523364486,
+        "changes": 214
+      },
+      {
+        "change_type": "standard",
+        "peer_reviewed": 1,
+        "cfr": 0.02349869451697128,
+        "changes": 2681
+      }
+    ],
+    "pseudo_r2": 0.16665408901010803,
+    "avoidable_failures_if_emergency_reviewed": 33.32255422945791,
+    "unreviewed_emergency_changes": 159
+  },
+  "problem_fix": {
+    "weeks_pre": 29,
+    "weeks_post": 11,
+    "mean_weekly_pre": 2.310344827586207,
+    "mean_weekly_post": 0.7272727272727273,
+    "level_rate_ratio": 0.31478968792401624,
+    "rr_ci": [
+      0.1512219876425342,
+      0.6552787009885048
+    ],
+    "p_value": 0.002001806627699637,
+    "pre_trend_p": 0.7042637293169293,
+    "dispersion": 0.8947368421052628,
+    "segmented_level_rr": 0.6887225976907771,
+    "segmented_p": 0.5179987718478902,
+    "incidents_avoided_per_quarter": 20.579937304075234,
+    "weekly": [
+      {
+        "week": "2026-03-02",
+        "n": 0,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-03-09",
+        "n": 3,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-03-16",
+        "n": 3,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-03-23",
+        "n": 2,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-03-30",
+        "n": 3,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-04-06",
+        "n": 2,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-04-13",
+        "n": 1,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-04-20",
+        "n": 3,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-04-27",
+        "n": 2,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-05-04",
+        "n": 0,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-05-11",
+        "n": 2,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-05-18",
+        "n": 2,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-05-25",
+        "n": 3,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-06-01",
+        "n": 2,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-06-08",
+        "n": 5,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-06-15",
+        "n": 2,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-06-22",
+        "n": 3,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-06-29",
+        "n": 2,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-07-06",
+        "n": 6,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-07-13",
+        "n": 4,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-07-20",
+        "n": 2,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-07-27",
+        "n": 1,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-08-03",
+        "n": 1,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-08-10",
+        "n": 2,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-08-17",
+        "n": 2,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-08-24",
+        "n": 2,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-08-31",
+        "n": 3,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-09-07",
+        "n": 3,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-09-14",
+        "n": 1,
+        "fitted": 2.3103448275862077
+      },
+      {
+        "week": "2026-09-21",
+        "n": 3,
+        "fitted": 0.7272727272727275
+      },
+      {
+        "week": "2026-09-28",
+        "n": 0,
+        "fitted": 0.7272727272727275
+      },
+      {
+        "week": "2026-10-05",
+        "n": 2,
+        "fitted": 0.7272727272727275
+      },
+      {
+        "week": "2026-10-12",
+        "n": 1,
+        "fitted": 0.7272727272727275
+      },
+      {
+        "week": "2026-10-19",
+        "n": 0,
+        "fitted": 0.7272727272727275
+      },
+      {
+        "week": "2026-10-26",
+        "n": 0,
+        "fitted": 0.7272727272727275
+      },
+      {
+        "week": "2026-11-02",
+        "n": 0,
+        "fitted": 0.7272727272727275
+      },
+      {
+        "week": "2026-11-09",
+        "n": 1,
+        "fitted": 0.7272727272727275
+      },
+      {
+        "week": "2026-11-16",
+        "n": 0,
+        "fitted": 0.7272727272727275
+      },
+      {
+        "week": "2026-11-23",
+        "n": 0,
+        "fitted": 0.7272727272727275
+      },
+      {
+        "week": "2026-11-30",
+        "n": 1,
+        "fitted": 0.7272727272727275
+      }
+    ]
+  },
+  "eos": {
+    "hosts_eos": 93,
+    "hosts_supported": 165,
+    "rate_eos": 2.5483870967741935,
+    "rate_supported": 1.2303030303030302,
+    "rate_ratio": 2.0713491180676944,
+    "ci": [
+      1.7173132937316045,
+      2.498371837323218
+    ],
+    "p_value": 3.3717035029402365e-14,
+    "excess_incidents_per_year": 122.58181818181818
+  },
+  "mttr": [
+    {
+      "priority": "P1",
+      "incidents": 96,
+      "mttr_hours": 3.44,
+      "within_sla_pct": 70.8
+    },
+    {
+      "priority": "P2",
+      "incidents": 588,
+      "mttr_hours": 7.18,
+      "within_sla_pct": 68.5
+    },
+    {
+      "priority": "P3",
+      "incidents": 1399,
+      "mttr_hours": 47.49,
+      "within_sla_pct": 82.6
+    },
+    {
+      "priority": "P4",
+      "incidents": 723,
+      "mttr_hours": 133.2,
+      "within_sla_pct": 76.2
+    }
+  ],
+  "kpis": [
+    {
+      "month": "2025-12",
+      "change_caused_incidents": 14.0,
+      "change_failure_rate_pct": 7.36,
+      "changes": 435.0,
+      "emergency_change_share_pct": 5.29,
+      "incidents": 207.0,
+      "mttr_hours_P1": 3.39,
+      "mttr_hours_P2": 7.77,
+      "mttr_hours_P3": 48.99,
+      "mttr_hours_P4": 159.48,
+      "repeat_p1p2_incidents": 27.0
+    },
+    {
+      "month": "2026-01",
+      "change_caused_incidents": 19.0,
+      "change_failure_rate_pct": 7.81,
+      "changes": 448.0,
+      "emergency_change_share_pct": 5.8,
+      "incidents": 223.0,
+      "mttr_hours_P1": 2.65,
+      "mttr_hours_P2": 7.21,
+      "mttr_hours_P3": 45.3,
+      "mttr_hours_P4": 142.02,
+      "repeat_p1p2_incidents": 44.0
+    },
+    {
+      "month": "2026-02",
+      "change_caused_incidents": 14.0,
+      "change_failure_rate_pct": 6.99,
+      "changes": 429.0,
+      "emergency_change_share_pct": 6.76,
+      "incidents": 212.0,
+      "mttr_hours_P1": 3.92,
+      "mttr_hours_P2": 7.32,
+      "mttr_hours_P3": 49.53,
+      "mttr_hours_P4": 151.86,
+      "repeat_p1p2_incidents": 41.0
+    },
+    {
+      "month": "2026-03",
+      "change_caused_incidents": 22.0,
+      "change_failure_rate_pct": 8.06,
+      "changes": 434.0,
+      "emergency_change_share_pct": 6.68,
+      "incidents": 267.0,
+      "mttr_hours_P1": 4.23,
+      "mttr_hours_P2": 6.45,
+      "mttr_hours_P3": 48.66,
+      "mttr_hours_P4": 118.45,
+      "repeat_p1p2_incidents": 53.0
+    },
+    {
+      "month": "2026-04",
+      "change_caused_incidents": 17.0,
+      "change_failure_rate_pct": 8.33,
+      "changes": 432.0,
+      "emergency_change_share_pct": 7.18,
+      "incidents": 239.0,
+      "mttr_hours_P1": 3.19,
+      "mttr_hours_P2": 6.17,
+      "mttr_hours_P3": 49.86,
+      "mttr_hours_P4": 136.75,
+      "repeat_p1p2_incidents": 49.0
+    },
+    {
+      "month": "2026-05",
+      "change_caused_incidents": 7.0,
+      "change_failure_rate_pct": 4.67,
+      "changes": 428.0,
+      "emergency_change_share_pct": 7.01,
+      "incidents": 231.0,
+      "mttr_hours_P1": 2.63,
+      "mttr_hours_P2": 8.6,
+      "mttr_hours_P3": 50.52,
+      "mttr_hours_P4": 124.9,
+      "repeat_p1p2_incidents": 50.0
+    },
+    {
+      "month": "2026-06",
+      "change_caused_incidents": 28.0,
+      "change_failure_rate_pct": 9.26,
+      "changes": 421.0,
+      "emergency_change_share_pct": 7.36,
+      "incidents": 234.0,
+      "mttr_hours_P1": 3.3,
+      "mttr_hours_P2": 7.14,
+      "mttr_hours_P3": 46.92,
+      "mttr_hours_P4": 149.15,
+      "repeat_p1p2_incidents": 54.0
+    },
+    {
+      "month": "2026-07",
+      "change_caused_incidents": 26.0,
+      "change_failure_rate_pct": 8.87,
+      "changes": 462.0,
+      "emergency_change_share_pct": 8.44,
+      "incidents": 253.0,
+      "mttr_hours_P1": 3.18,
+      "mttr_hours_P2": 7.3,
+      "mttr_hours_P3": 44.94,
+      "mttr_hours_P4": 119.54,
+      "repeat_p1p2_incidents": 58.0
+    },
+    {
+      "month": "2026-08",
+      "change_caused_incidents": 19.0,
+      "change_failure_rate_pct": 7.92,
+      "changes": 442.0,
+      "emergency_change_share_pct": 6.56,
+      "incidents": 245.0,
+      "mttr_hours_P1": 3.22,
+      "mttr_hours_P2": 7.09,
+      "mttr_hours_P3": 43.58,
+      "mttr_hours_P4": 128.62,
+      "repeat_p1p2_incidents": 52.0
+    },
+    {
+      "month": "2026-09",
+      "change_caused_incidents": 16.0,
+      "change_failure_rate_pct": 6.45,
+      "changes": 434.0,
+      "emergency_change_share_pct": 7.6,
+      "incidents": 238.0,
+      "mttr_hours_P1": 3.08,
+      "mttr_hours_P2": 8.12,
+      "mttr_hours_P3": 48.48,
+      "mttr_hours_P4": 121.68,
+      "repeat_p1p2_incidents": 46.0
+    },
+    {
+      "month": "2026-10",
+      "change_caused_incidents": 17.0,
+      "change_failure_rate_pct": 7.64,
+      "changes": 445.0,
+      "emergency_change_share_pct": 8.31,
+      "incidents": 253.0,
+      "mttr_hours_P1": 5.39,
+      "mttr_hours_P2": 6.31,
+      "mttr_hours_P3": 47.16,
+      "mttr_hours_P4": 132.45,
+      "repeat_p1p2_incidents": 54.0
+    },
+    {
+      "month": "2026-11",
+      "change_caused_incidents": 13.0,
+      "change_failure_rate_pct": 6.91,
+      "changes": 391.0,
+      "emergency_change_share_pct": 6.91,
+      "incidents": 219.0,
+      "mttr_hours_P1": 1.91,
+      "mttr_hours_P2": 6.91,
+      "mttr_hours_P3": 46.67,
+      "mttr_hours_P4": 117.87,
+      "repeat_p1p2_incidents": 41.0
+    }
+  ],
+  "headline": {
+    "renewal_savings_eur": 394266.0,
+    "compliance_exposure_eur": 674500.0,
+    "reclaimable_seats": 968.0,
+    "overall_cfr": 0.07537012113055182
+  }
+}

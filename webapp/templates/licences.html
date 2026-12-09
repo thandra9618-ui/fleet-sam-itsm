@@ -1,0 +1,21 @@
+{% extends "base.html" %}{% block body %}
+<h1>Software asset position</h1>
+<p class="sub">Entitlement vs consumption by each vendor's licence metric. Recommended quantity = consumption after reclaim, plus 5% headroom.</p>
+<div class="card"><table>
+<tr><th>Product</th><th>Metric</th><th class="r">Entitled</th><th class="r">Consumed</th><th class="r">Shortfall</th><th class="r">Reclaimable</th>
+<th class="r">Recommend</th><th>Renewal</th><th class="r">Renewal impact</th><th class="r">On EOS version</th></tr>
+{% for r in pos %}<tr>
+<td>{{ r.name }}</td><td>{{ r.metric }}</td><td class="r">{{ "{:,.0f}".format(r.entitled) }}</td><td class="r">{{ "{:,.0f}".format(r.consumed) }}</td>
+<td class="r {{ 'bad' if r.shortfall > 0 }}">{{ "{:,.0f}".format(r.shortfall) }}</td><td class="r">{{ "{:,.0f}".format(r.reclaimable) }}</td>
+<td class="r">{{ "{:,.0f}".format(r.recommended_qty) }}</td><td>{{ r.renewal_date }} ({{ r.days_to_renewal }}d)</td>
+<td class="r {{ 'good' if r.renewal_delta_eur > 0 else 'bad' }}">{{ ('+' if r.renewal_delta_eur > 0 else '') ~ (r.renewal_delta_eur|eur) }}</td>
+<td class="r">{{ r.active_on_eos_version }}</td></tr>{% endfor %}
+</table>
+<p class="note">Negative renewal impact = true-up cost. Vectra DB counts prod cores × 0.5 core factor; non-prod is covered by the free developer licence.
+Per-host products count every registered agent, so agents left on decommissioned hosts still consume licences until deregistered.</p></div>
+<div class="grid2">
+  <div class="card"><b>Vectra DB licensed cores vs entitlement</b>{{ trend_chart|safe }}
+    <p class="note">The 12 × 32-core payments hosts added in July took consumption past entitlement. Decommissions since then have not closed the gap.</p></div>
+  <div class="card"><b>Reclaim value by product and reason (€ a year)</b>{{ reclaim_chart|safe }}</div>
+</div>
+{% endblock %}

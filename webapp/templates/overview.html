@@ -1,0 +1,30 @@
+{% extends "base.html" %}{% block body %}
+<h1>Fleet savings and risk, November 2026</h1>
+<p class="sub">Software licence position across 6 contracts and 2,412 hosts, plus 12 months of change, incident and problem records.</p>
+<div class="tiles">
+  <div class="tile"><div class="k">Renewal savings available</div><div class="v good">{{ h.renewal_savings_eur|eur }}</div>
+    <div class="n">a year, by reclaiming {{ "{:,.0f}".format(h.reclaimable_seats) }} seats and agents, then renewing at the right size</div></div>
+  <div class="tile"><div class="k">Compliance exposure</div><div class="v bad">{{ h.compliance_exposure_eur|eur }}</div>
+    <div class="n">Vectra DB: {{ "%.0f"|format(a.licence_position|selectattr('product_code','equalto','VDB')|map(attribute='shortfall')|first) }} cores over entitlement since the July cluster expansion</div></div>
+  <div class="tile"><div class="k">Change failure rate</div><div class="v">{{ h.overall_cfr|pct }}</div>
+    <div class="n">Emergency changes fail at {{ "%.0f"|format(a.change_model.terms[0].odds_ratio) }}× the odds of standard ones</div></div>
+  <div class="tile"><div class="k">checkout-api repeat P2s</div><div class="v good">−{{ "%.0f"|format(100*(1-a.problem_fix.level_rate_ratio)) }}%</div>
+    <div class="n">after the PRB0001 fix on 15 Sep: about {{ "%.0f"|format(a.problem_fix.incidents_avoided_per_quarter) }} incidents avoided a quarter</div></div>
+</div>
+<h2>Decisions needed</h2>
+<div class="card"><table>
+<tr><th>#</th><th>Decision</th><th class="r">Value</th><th>By</th></tr>
+<tr><td>1</td><td>Negotiate a Vectra DB true-up now rather than wait for vendor audit, or move the 12 new payments hosts to fewer cores</td><td class="r bad">{{ h.compliance_exposure_eur|eur }} exposure</td><td>Before 28 Feb 2027 renewal</td></tr>
+{% for r in a.licence_position|selectattr('renewal_delta_eur','gt',0)|sort(attribute='renewal_date') %}
+<tr><td>{{ loop.index + 1 }}</td><td>{{ r.name }}: reclaim {{ "%.0f"|format(r.reclaimable) }}, renew at {{ "%.0f"|format(r.recommended_qty) }} instead of {{ "%.0f"|format(r.entitled) }}</td>
+<td class="r good">{{ r.renewal_delta_eur|eur }} a year</td><td>{{ r.renewal_date }}</td></tr>{% endfor %}
+<tr><td>{{ (a.licence_position|selectattr('renewal_delta_eur','gt',0)|list|length) + 2 }}</td><td>Require peer review on emergency changes ({{ a.change_model.unreviewed_emergency_changes }} went in unreviewed this year)</td>
+<td class="r">≈{{ "%.0f"|format(a.change_model.avoidable_failures_if_emergency_reviewed) }} fewer failed changes a year</td><td>CAB policy</td></tr>
+<tr><td>{{ (a.licence_position|selectattr('renewal_delta_eur','gt',0)|list|length) + 3 }}</td><td>Upgrade {{ a.eos.hosts_eos }} Atlas Analytics hosts off end-of-support 4.x</td>
+<td class="r">≈{{ "%.0f"|format(a.eos.excess_incidents_per_year) }} fewer incidents a year</td><td>Q1 2027</td></tr>
+</table></div>
+<div class="grid2">
+  <div class="card"><b>Change failure rate by month (%)</b>{{ cfr_chart|safe }}</div>
+  <div class="card"><b>Repeat P1/P2 incidents by month (all services)</b>{{ repeat_chart|safe }}</div>
+</div>
+{% endblock %}

@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fleet analytics · Reclaim</title>
+<style>
+:root { color-scheme: light; --surface:#ffffff; --bg:#f6f6f4; --ink:#191919; --ink2:#666666; --rule:#e4e4e0;
+        --s1:#257de0; --s2:#f47230; --s3:#00b894; --bad:#c62828; --good:#1b7f3b; }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; --surface:#191919; --bg:#111111; --ink:#efefef; --ink2:#9c9c9c;
+        --rule:#2c2c2c; --s1:#338ced; --s2:#e76624; --s3:#00a888; --bad:#ef6b6b; --good:#4cc26a; } }
+* { box-sizing: border-box; }
+body { margin:0; font:14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+header { background:var(--surface); border-bottom:1px solid var(--rule); padding:12px 28px; display:flex; gap:28px; align-items:center; flex-wrap:wrap; }
+header b { font-size:15px; } nav a { color:var(--ink2); text-decoration:none; margin-right:18px; padding:4px 0; }
+nav a.on { color:var(--ink); border-bottom:2px solid var(--s1); }
+main { max-width:1120px; margin:0 auto; padding:24px 28px 60px; }
+h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:16px; margin:28px 0 8px; } .sub { color:var(--ink2); margin:0 0 18px; }
+.tiles { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:12px; }
+.tile { background:var(--surface); border:1px solid var(--rule); border-radius:10px; padding:14px 16px; }
+.tile .k { color:var(--ink2); font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+.tile .v { font-size:26px; font-weight:600; margin:2px 0; } .tile .n { color:var(--ink2); font-size:12.5px; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:10px; padding:16px 18px; margin-top:12px; }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit, minmax(420px, 1fr)); gap:12px; }
+table { width:100%; border-collapse:collapse; font-size:13px; font-variant-numeric:tabular-nums; }
+th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--rule); } th { color:var(--ink2); font-weight:500; }
+td.r, th.r { text-align:right; } .bad { color:var(--bad); font-weight:600; } .good { color:var(--good); }
+.chart { width:100%; height:auto; } .chart .grid { stroke:var(--rule); } .chart .ref { stroke:var(--bad); stroke-dasharray:5 4; stroke-width:1.5; }
+.chart .tick { fill:var(--ink2); font-size:11px; } .chart .lab { fill:var(--ink); font-size:11.5px; }
+.note { color:var(--ink2); font-size:12.5px; } a { color:var(--s1); }
+select, button { font:inherit; padding:5px 8px; border:1px solid var(--rule); border-radius:6px; background:var(--surface); color:var(--ink); }
+</style>
+</head>
+<body>
+<header><b>Northwind Commerce · Fleet analytics</b>
+<nav>
+  <a href="index.html" class="">Overview</a>
+  <a href="licences.html" class="">Software assets</a>
+  <a href="reclaim.html" class="on">Reclaim list</a>
+  <a href="service.html" class="">Change, incident &amp; problem</a>
+</nav></header>
+<main>
+<h1>Reclaim list</h1>
+<p class="sub">Seats and agents to harvest: leavers, users idle 90+ days, and agents still registered on decommissioned hosts.</p>
+<p class="note">Filter available in the live app.</p>
+<div class="card"><table>
+<tr><th>Product</th><th>Kind</th><th>Subject</th><th>Team / service</th><th>Reason</th><th>Last used</th><th class="r">Days</th><th class="r">€ a year</th></tr>
+<tr><td>ORB</td><td>install</td><td>I003126</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">353</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I003127</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">353</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I005093</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">350</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I002013</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">350</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I005092</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">350</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I002012</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">350</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I004045</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">347</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I004044</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">347</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I000018</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">346</td><td class="r">350</td></tr><tr><td>ATL</td><td>install</td><td>I000019</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">346</td><td class="r">2,400</td></tr><tr><td>ORB</td><td>install</td><td>I000017</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">346</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I004954</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">345</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I004953</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">345</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I003647</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">342</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I003646</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">342</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I002498</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">341</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I002499</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">341</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I001958</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">340</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I001268</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">340</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I001267</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">340</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I001959</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">340</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I000403</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">339</td><td class="r">350</td></tr><tr><td>ATL</td><td>install</td><td>I000404</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">339</td><td class="r">2,400</td></tr><tr><td>ORB</td><td>install</td><td>I000402</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">339</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I000368</td><td>payments</td><td>decommissioned host</td>
+<td>—</td><td class="r">338</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I000367</td><td>payments</td><td>decommissioned host</td>
+<td>—</td><td class="r">338</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I001074</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">337</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I001073</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">337</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I000627</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">335</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I000628</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">335</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I001029</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">334</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I001028</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">334</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I002311</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">332</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U20311</td><td>Search</td><td>leaver</td>
+<td>2026-01-02</td><td class="r">332</td><td class="r">72</td></tr><tr><td>ATL</td><td>install</td><td>I002313</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">332</td><td class="r">2,400</td></tr><tr><td>HLX</td><td>install</td><td>I002312</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">332</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I001263</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">331</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I001264</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">331</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I003395</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">330</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I003146</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">330</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I003396</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">330</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I003145</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">330</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I000887</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">329</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U20388</td><td>Media</td><td>leaver</td>
+<td>2026-01-05</td><td class="r">329</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20587</td><td>Media</td><td>leaver</td>
+<td>2026-01-05</td><td class="r">329</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I000888</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">329</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20899</td><td>Listings</td><td>leaver</td>
+<td>2026-01-05</td><td class="r">329</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I002021</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">328</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U21429</td><td>Data Platform</td><td>leaver</td>
+<td>2026-01-06</td><td class="r">328</td><td class="r">72</td></tr><tr><td>HLX</td><td>install</td><td>I002022</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">328</td><td class="r">350</td></tr><tr><td>CNF</td><td>named_user</td><td>U21186</td><td>Checkout</td><td>leaver</td>
+<td>2026-01-06</td><td class="r">328</td><td class="r">72</td></tr><tr><td>CNF</td><td>named_user</td><td>U20060</td><td>Comms</td><td>leaver</td>
+<td>2026-01-06</td><td class="r">328</td><td class="r">72</td></tr><tr><td>HLX</td><td>install</td><td>I002093</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">326</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I002092</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">326</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21403</td><td>Comms</td><td>leaver</td>
+<td>2026-01-08</td><td class="r">326</td><td class="r">499</td></tr><tr><td>ATL</td><td>install</td><td>I001955</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">325</td><td class="r">2,400</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21134</td><td>Data Platform</td><td>leaver</td>
+<td>2026-01-09</td><td class="r">325</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I001749</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">325</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I001954</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">325</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I001953</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">325</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I001750</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">325</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20840</td><td>Identity</td><td>leaver</td>
+<td>2026-01-09</td><td class="r">325</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I002792</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">323</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I002791</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">323</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U21311</td><td>Search</td><td>leaver</td>
+<td>2026-01-12</td><td class="r">322</td><td class="r">72</td></tr><tr><td>ORB</td><td>install</td><td>I005125</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">322</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I005126</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">322</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21384</td><td>Payments</td><td>leaver</td>
+<td>2026-01-13</td><td class="r">321</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I002075</td><td>payments</td><td>decommissioned host</td>
+<td>—</td><td class="r">321</td><td class="r">350</td></tr><tr><td>CNF</td><td>named_user</td><td>U20672</td><td>Data Platform</td><td>leaver</td>
+<td>2026-01-13</td><td class="r">321</td><td class="r">72</td></tr><tr><td>ORB</td><td>install</td><td>I002074</td><td>payments</td><td>decommissioned host</td>
+<td>—</td><td class="r">321</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U21783</td><td>Listings</td><td>leaver</td>
+<td>2026-01-15</td><td class="r">319</td><td class="r">72</td></tr><tr><td>CNF</td><td>named_user</td><td>U20162</td><td>Media</td><td>leaver</td>
+<td>2026-01-15</td><td class="r">319</td><td class="r">72</td></tr><tr><td>CNF</td><td>named_user</td><td>U21545</td><td>Search</td><td>leaver</td>
+<td>2026-01-15</td><td class="r">319</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21618</td><td>Listings</td><td>leaver</td>
+<td>2026-01-16</td><td class="r">318</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21009</td><td>Comms</td><td>leaver</td>
+<td>2026-01-16</td><td class="r">318</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21349</td><td>Identity</td><td>leaver</td>
+<td>2026-01-16</td><td class="r">318</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20979</td><td>Listings</td><td>leaver</td>
+<td>2026-01-16</td><td class="r">318</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I003613</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">317</td><td class="r">350</td></tr><tr><td>ATL</td><td>install</td><td>I003614</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">317</td><td class="r">2,400</td></tr><tr><td>ORB</td><td>install</td><td>I003612</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">317</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I004678</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">316</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I004679</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">316</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I001582</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">315</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I001581</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">315</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U21409</td><td>Data Platform</td><td>leaver</td>
+<td>2026-01-21</td><td class="r">313</td><td class="r">72</td></tr><tr><td>HLX</td><td>install</td><td>I002551</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">313</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I002550</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">313</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20493</td><td>Comms</td><td>leaver</td>
+<td>2026-01-21</td><td class="r">313</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I001797</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">312</td><td class="r">350</td></tr><tr><td>CNF</td><td>named_user</td><td>U21009</td><td>Comms</td><td>leaver</td>
+<td>2026-01-22</td><td class="r">312</td><td class="r">72</td></tr><tr><td>ORB</td><td>install</td><td>I000250</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">312</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I001796</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">312</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I004749</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">312</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I000251</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">312</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I004750</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">312</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I002701</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">309</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I002702</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">309</td><td class="r">350</td></tr><tr><td>ATL</td><td>install</td><td>I004611</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">307</td><td class="r">2,400</td></tr><tr><td>ORB</td><td>install</td><td>I003929</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">307</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I004609</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">307</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I004610</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">307</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I003930</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">307</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I003792</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">306</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20311</td><td>Search</td><td>leaver</td>
+<td>2026-01-28</td><td class="r">306</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20178</td><td>Checkout</td><td>leaver</td>
+<td>2026-01-28</td><td class="r">306</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I003793</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">306</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I000605</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">306</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I000604</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">306</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I002006</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">305</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I002005</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">305</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U21638</td><td>Comms</td><td>leaver</td>
+<td>2026-01-30</td><td class="r">304</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21567</td><td>Seller</td><td>leaver</td>
+<td>2026-02-02</td><td class="r">301</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U20781</td><td>Listings</td><td>leaver</td>
+<td>2026-02-03</td><td class="r">300</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21664</td><td>Search</td><td>inactive</td>
+<td>2026-02-03</td><td class="r">300</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I000936</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">300</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I000937</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">300</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I000292</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">299</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I000047</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">299</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I000048</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">299</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I003684</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">299</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21278</td><td>Payments</td><td>inactive</td>
+<td>2026-02-04</td><td class="r">299</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I003685</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">299</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21758</td><td>Media</td><td>inactive</td>
+<td>2026-02-04</td><td class="r">299</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I000293</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">299</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20539</td><td>Checkout</td><td>inactive</td>
+<td>2026-02-05</td><td class="r">298</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I001603</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">298</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21314</td><td>Seller</td><td>inactive</td>
+<td>2026-02-05</td><td class="r">298</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I001604</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">298</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20312</td><td>Checkout</td><td>leaver</td>
+<td>2026-02-05</td><td class="r">298</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I001081</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">297</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20512</td><td>Comms</td><td>inactive</td>
+<td>2026-02-06</td><td class="r">297</td><td class="r">499</td></tr><tr><td>ATL</td><td>install</td><td>I001083</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">297</td><td class="r">2,400</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20204</td><td>Identity</td><td>inactive</td>
+<td>2026-02-06</td><td class="r">297</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20389</td><td>Payments</td><td>leaver</td>
+<td>2026-02-06</td><td class="r">297</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21090</td><td>Search</td><td>inactive</td>
+<td>2026-02-06</td><td class="r">297</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20207</td><td>Comms</td><td>inactive</td>
+<td>2026-02-06</td><td class="r">297</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20978</td><td>Data Platform</td><td>inactive</td>
+<td>2026-02-06</td><td class="r">297</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I001082</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">297</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21393</td><td>Payments</td><td>inactive</td>
+<td>2026-02-06</td><td class="r">297</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20239</td><td>Identity</td><td>inactive</td>
+<td>2026-02-06</td><td class="r">297</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I002574</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">296</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I002575</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">296</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I003655</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">296</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I003656</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">296</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I005005</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">295</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I005004</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">295</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21722</td><td>Comms</td><td>inactive</td>
+<td>2026-02-09</td><td class="r">294</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I001146</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">294</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I001147</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">294</td><td class="r">350</td></tr><tr><td>CNF</td><td>named_user</td><td>U20496</td><td>Search</td><td>leaver</td>
+<td>2026-02-09</td><td class="r">294</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21564</td><td>Checkout</td><td>inactive</td>
+<td>2026-02-10</td><td class="r">293</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20790</td><td>Listings</td><td>inactive</td>
+<td>2026-02-10</td><td class="r">293</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21732</td><td>Seller</td><td>leaver</td>
+<td>2026-02-10</td><td class="r">293</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21293</td><td>Comms</td><td>leaver</td>
+<td>2026-02-11</td><td class="r">292</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21134</td><td>Data Platform</td><td>leaver</td>
+<td>2026-02-11</td><td class="r">292</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20169</td><td>Data Platform</td><td>inactive</td>
+<td>2026-02-11</td><td class="r">292</td><td class="r">499</td></tr><tr><td>ATL</td><td>install</td><td>I005281</td><td>analytics</td><td>installed, unused</td>
+<td>2026-02-11</td><td class="r">292</td><td class="r">2,400</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20508</td><td>Search</td><td>inactive</td>
+<td>2026-02-12</td><td class="r">291</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20517</td><td>Search</td><td>inactive</td>
+<td>2026-02-12</td><td class="r">291</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20073</td><td>Data Platform</td><td>inactive</td>
+<td>2026-02-12</td><td class="r">291</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I004877</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">290</td><td class="r">350</td></tr><tr><td>CNF</td><td>named_user</td><td>U20389</td><td>Payments</td><td>leaver</td>
+<td>2026-02-13</td><td class="r">290</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21326</td><td>Seller</td><td>leaver</td>
+<td>2026-02-13</td><td class="r">290</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21625</td><td>Data Platform</td><td>inactive</td>
+<td>2026-02-13</td><td class="r">290</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21700</td><td>Payments</td><td>inactive</td>
+<td>2026-02-13</td><td class="r">290</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U20493</td><td>Comms</td><td>leaver</td>
+<td>2026-02-13</td><td class="r">290</td><td class="r">72</td></tr><tr><td>CNF</td><td>named_user</td><td>U20647</td><td>Search</td><td>leaver</td>
+<td>2026-02-13</td><td class="r">290</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21265</td><td>Search</td><td>inactive</td>
+<td>2026-02-13</td><td class="r">290</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I004876</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">290</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I000601</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">288</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I003718</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">288</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I000600</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">288</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I003719</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">288</td><td class="r">350</td></tr><tr><td>ATL</td><td>install</td><td>I002708</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">287</td><td class="r">2,400</td></tr><tr><td>ORB</td><td>install</td><td>I002706</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">287</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20406</td><td>Payments</td><td>inactive</td>
+<td>2026-02-16</td><td class="r">287</td><td class="r">499</td></tr><tr><td>ATL</td><td>install</td><td>I001208</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">287</td><td class="r">2,400</td></tr><tr><td>ORB</td><td>install</td><td>I001206</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">287</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I001207</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">287</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I002194</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">287</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I002193</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">287</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I002707</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">287</td><td class="r">350</td></tr><tr><td>ATL</td><td>install</td><td>I004964</td><td>analytics</td><td>installed, unused</td>
+<td>2026-02-17</td><td class="r">286</td><td class="r">2,400</td></tr><tr><td>HLX</td><td>install</td><td>I003356</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">286</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I003355</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">286</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U21146</td><td>Seller</td><td>leaver</td>
+<td>2026-02-17</td><td class="r">286</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20955</td><td>Identity</td><td>leaver</td>
+<td>2026-02-18</td><td class="r">285</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U20684</td><td>Checkout</td><td>leaver</td>
+<td>2026-02-18</td><td class="r">285</td><td class="r">72</td></tr><tr><td>CNF</td><td>named_user</td><td>U21753</td><td>Search</td><td>leaver</td>
+<td>2026-02-18</td><td class="r">285</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21080</td><td>Seller</td><td>inactive</td>
+<td>2026-02-18</td><td class="r">285</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20400</td><td>Search</td><td>inactive</td>
+<td>2026-02-19</td><td class="r">284</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I003563</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">284</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I003562</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">284</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21588</td><td>Data Platform</td><td>leaver</td>
+<td>2026-02-19</td><td class="r">284</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20513</td><td>Search</td><td>inactive</td>
+<td>2026-02-19</td><td class="r">284</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20123</td><td>Seller</td><td>inactive</td>
+<td>2026-02-19</td><td class="r">284</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I000730</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">284</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I000731</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">284</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20478</td><td>Comms</td><td>leaver</td>
+<td>2026-02-20</td><td class="r">283</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21157</td><td>Identity</td><td>leaver</td>
+<td>2026-02-20</td><td class="r">283</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21070</td><td>Media</td><td>inactive</td>
+<td>2026-02-20</td><td class="r">283</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I002206</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">282</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I002207</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">282</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I000272</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">281</td><td class="r">180</td></tr><tr><td>ATL</td><td>install</td><td>I000274</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">281</td><td class="r">2,400</td></tr><tr><td>HLX</td><td>install</td><td>I000273</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">281</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I004144</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">280</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I004145</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">280</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20707</td><td>Media</td><td>inactive</td>
+<td>2026-02-23</td><td class="r">280</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20480</td><td>Listings</td><td>inactive</td>
+<td>2026-02-23</td><td class="r">280</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21742</td><td>Identity</td><td>inactive</td>
+<td>2026-02-23</td><td class="r">280</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20507</td><td>Payments</td><td>leaver</td>
+<td>2026-02-23</td><td class="r">280</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21352</td><td>Checkout</td><td>inactive</td>
+<td>2026-02-24</td><td class="r">279</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U20079</td><td>Checkout</td><td>leaver</td>
+<td>2026-02-24</td><td class="r">279</td><td class="r">72</td></tr><tr><td>CNF</td><td>named_user</td><td>U20502</td><td>Comms</td><td>leaver</td>
+<td>2026-02-24</td><td class="r">279</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20083</td><td>Checkout</td><td>inactive</td>
+<td>2026-02-24</td><td class="r">279</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21310</td><td>Data Platform</td><td>inactive</td>
+<td>2026-02-25</td><td class="r">278</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20203</td><td>Identity</td><td>inactive</td>
+<td>2026-02-25</td><td class="r">278</td><td class="r">499</td></tr><tr><td>ATL</td><td>install</td><td>I000101</td><td>search</td><td>installed, unused</td>
+<td>2026-02-25</td><td class="r">278</td><td class="r">2,400</td></tr><tr><td>CNF</td><td>named_user</td><td>U20806</td><td>Media</td><td>leaver</td>
+<td>2026-02-25</td><td class="r">278</td><td class="r">72</td></tr><tr><td>ORB</td><td>install</td><td>I004392</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">278</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20515</td><td>Checkout</td><td>inactive</td>
+<td>2026-02-25</td><td class="r">278</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I004393</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">278</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I004600</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">277</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20224</td><td>Checkout</td><td>inactive</td>
+<td>2026-02-26</td><td class="r">277</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I004599</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">277</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U21718</td><td>Search</td><td>leaver</td>
+<td>2026-02-26</td><td class="r">277</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20331</td><td>Identity</td><td>inactive</td>
+<td>2026-02-27</td><td class="r">276</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I004822</td><td>payments</td><td>decommissioned host</td>
+<td>—</td><td class="r">276</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I004821</td><td>payments</td><td>decommissioned host</td>
+<td>—</td><td class="r">276</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U20700</td><td>Comms</td><td>leaver</td>
+<td>2026-02-27</td><td class="r">276</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21280</td><td>Data Platform</td><td>inactive</td>
+<td>2026-02-27</td><td class="r">276</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21049</td><td>Media</td><td>leaver</td>
+<td>2026-02-27</td><td class="r">276</td><td class="r">72</td></tr><tr><td>ATL</td><td>install</td><td>I003801</td><td>seller-hub</td><td>installed, unused</td>
+<td>2026-02-28</td><td class="r">275</td><td class="r">2,400</td></tr><tr><td>HLX</td><td>install</td><td>I004808</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">274</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I000210</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">274</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I000211</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">274</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I004807</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">274</td><td class="r">180</td></tr><tr><td>ATL</td><td>install</td><td>I003178</td><td>search</td><td>installed, unused</td>
+<td>2026-03-02</td><td class="r">273</td><td class="r">2,400</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20843</td><td>Data Platform</td><td>inactive</td>
+<td>2026-03-02</td><td class="r">273</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20585</td><td>Comms</td><td>inactive</td>
+<td>2026-03-02</td><td class="r">273</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21293</td><td>Comms</td><td>leaver</td>
+<td>2026-03-02</td><td class="r">273</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21707</td><td>Listings</td><td>inactive</td>
+<td>2026-03-03</td><td class="r">272</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I001130</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">272</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I001131</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">272</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21487</td><td>Listings</td><td>inactive</td>
+<td>2026-03-03</td><td class="r">272</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20580</td><td>Seller</td><td>leaver</td>
+<td>2026-03-03</td><td class="r">272</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20701</td><td>Identity</td><td>inactive</td>
+<td>2026-03-03</td><td class="r">272</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20742</td><td>Media</td><td>inactive</td>
+<td>2026-03-05</td><td class="r">270</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20091</td><td>Seller</td><td>inactive</td>
+<td>2026-03-05</td><td class="r">270</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20785</td><td>Listings</td><td>inactive</td>
+<td>2026-03-06</td><td class="r">269</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21459</td><td>Search</td><td>leaver</td>
+<td>2026-03-06</td><td class="r">269</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21005</td><td>Media</td><td>inactive</td>
+<td>2026-03-06</td><td class="r">269</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21403</td><td>Comms</td><td>leaver</td>
+<td>2026-03-06</td><td class="r">269</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21637</td><td>Listings</td><td>inactive</td>
+<td>2026-03-06</td><td class="r">269</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I001719</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">268</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I001718</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">268</td><td class="r">180</td></tr><tr><td>ATL</td><td>install</td><td>I004344</td><td>seller-hub</td><td>installed, unused</td>
+<td>2026-03-07</td><td class="r">268</td><td class="r">2,400</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21420</td><td>Payments</td><td>inactive</td>
+<td>2026-03-09</td><td class="r">266</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20584</td><td>Checkout</td><td>inactive</td>
+<td>2026-03-10</td><td class="r">265</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20430</td><td>Checkout</td><td>inactive</td>
+<td>2026-03-10</td><td class="r">265</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I003873</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">265</td><td class="r">180</td></tr><tr><td>ATL</td><td>install</td><td>I004143</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">265</td><td class="r">2,400</td></tr><tr><td>ORB</td><td>install</td><td>I004141</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">265</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I004142</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">265</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I003874</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">265</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20187</td><td>Comms</td><td>inactive</td>
+<td>2026-03-11</td><td class="r">264</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I004438</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">264</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21594</td><td>Data Platform</td><td>inactive</td>
+<td>2026-03-11</td><td class="r">264</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21411</td><td>Checkout</td><td>inactive</td>
+<td>2026-03-11</td><td class="r">264</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I004439</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">264</td><td class="r">350</td></tr><tr><td>CNF</td><td>named_user</td><td>U20979</td><td>Listings</td><td>leaver</td>
+<td>2026-03-12</td><td class="r">263</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21168</td><td>Comms</td><td>inactive</td>
+<td>2026-03-12</td><td class="r">263</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20259</td><td>Checkout</td><td>inactive</td>
+<td>2026-03-12</td><td class="r">263</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21146</td><td>Seller</td><td>leaver</td>
+<td>2026-03-12</td><td class="r">263</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21662</td><td>Identity</td><td>inactive</td>
+<td>2026-03-13</td><td class="r">262</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21522</td><td>Listings</td><td>inactive</td>
+<td>2026-03-13</td><td class="r">262</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U20178</td><td>Checkout</td><td>leaver</td>
+<td>2026-03-13</td><td class="r">262</td><td class="r">72</td></tr><tr><td>HLX</td><td>install</td><td>I002334</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">262</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21600</td><td>Seller</td><td>inactive</td>
+<td>2026-03-13</td><td class="r">262</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20943</td><td>Comms</td><td>inactive</td>
+<td>2026-03-13</td><td class="r">262</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I002333</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">262</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I003860</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">261</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I005226</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">261</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I005227</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">261</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I004092</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">261</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I003861</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">261</td><td class="r">350</td></tr><tr><td>ATL</td><td>install</td><td>I002390</td><td>analytics</td><td>installed, unused</td>
+<td>2026-03-14</td><td class="r">261</td><td class="r">2,400</td></tr><tr><td>ORB</td><td>install</td><td>I004091</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">261</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U21221</td><td>Seller</td><td>leaver</td>
+<td>2026-03-16</td><td class="r">259</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21095</td><td>Payments</td><td>inactive</td>
+<td>2026-03-16</td><td class="r">259</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21034</td><td>Data Platform</td><td>leaver</td>
+<td>2026-03-17</td><td class="r">258</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20823</td><td>Identity</td><td>inactive</td>
+<td>2026-03-17</td><td class="r">258</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20181</td><td>Listings</td><td>inactive</td>
+<td>2026-03-17</td><td class="r">258</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20900</td><td>Comms</td><td>inactive</td>
+<td>2026-03-17</td><td class="r">258</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I000010</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">257</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21712</td><td>Identity</td><td>inactive</td>
+<td>2026-03-18</td><td class="r">257</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20619</td><td>Data Platform</td><td>inactive</td>
+<td>2026-03-18</td><td class="r">257</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20505</td><td>Data Platform</td><td>inactive</td>
+<td>2026-03-18</td><td class="r">257</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I000009</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">257</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21651</td><td>Search</td><td>inactive</td>
+<td>2026-03-19</td><td class="r">256</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20876</td><td>Checkout</td><td>inactive</td>
+<td>2026-03-19</td><td class="r">256</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21205</td><td>Listings</td><td>leaver</td>
+<td>2026-03-19</td><td class="r">256</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U20774</td><td>Search</td><td>leaver</td>
+<td>2026-03-19</td><td class="r">256</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20590</td><td>Seller</td><td>inactive</td>
+<td>2026-03-19</td><td class="r">256</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20516</td><td>Checkout</td><td>inactive</td>
+<td>2026-03-19</td><td class="r">256</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20545</td><td>Checkout</td><td>inactive</td>
+<td>2026-03-20</td><td class="r">255</td><td class="r">499</td></tr><tr><td>ATL</td><td>install</td><td>I000223</td><td>search</td><td>installed, unused</td>
+<td>2026-03-20</td><td class="r">255</td><td class="r">2,400</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21704</td><td>Identity</td><td>inactive</td>
+<td>2026-03-20</td><td class="r">255</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U20963</td><td>Comms</td><td>leaver</td>
+<td>2026-03-20</td><td class="r">255</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20786</td><td>Listings</td><td>inactive</td>
+<td>2026-03-20</td><td class="r">255</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21319</td><td>Search</td><td>leaver</td>
+<td>2026-03-20</td><td class="r">255</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I003179</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">254</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I003180</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">254</td><td class="r">350</td></tr><tr><td>CNF</td><td>named_user</td><td>U21567</td><td>Seller</td><td>leaver</td>
+<td>2026-03-23</td><td class="r">252</td><td class="r">72</td></tr><tr><td>ORB</td><td>install</td><td>I000573</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">252</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I000574</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">252</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20852</td><td>Identity</td><td>inactive</td>
+<td>2026-03-23</td><td class="r">252</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I004426</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">252</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21493</td><td>Search</td><td>inactive</td>
+<td>2026-03-23</td><td class="r">252</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I004638</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">252</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I004427</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">252</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I004639</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">252</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21532</td><td>Search</td><td>inactive</td>
+<td>2026-03-23</td><td class="r">252</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21533</td><td>Comms</td><td>leaver</td>
+<td>2026-03-24</td><td class="r">251</td><td class="r">72</td></tr><tr><td>CNF</td><td>named_user</td><td>U20195</td><td>Checkout</td><td>leaver</td>
+<td>2026-03-24</td><td class="r">251</td><td class="r">72</td></tr><tr><td>ORB</td><td>install</td><td>I002901</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">250</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I001985</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">250</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21088</td><td>Data Platform</td><td>leaver</td>
+<td>2026-03-25</td><td class="r">250</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I002902</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">250</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I002556</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">250</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I001986</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">250</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I002557</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">250</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21378</td><td>Data Platform</td><td>inactive</td>
+<td>2026-03-25</td><td class="r">250</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20518</td><td>Checkout</td><td>inactive</td>
+<td>2026-03-26</td><td class="r">249</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21438</td><td>Identity</td><td>inactive</td>
+<td>2026-03-26</td><td class="r">249</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I005072</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">249</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20806</td><td>Media</td><td>leaver</td>
+<td>2026-03-26</td><td class="r">249</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I005073</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">249</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I002273</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">249</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21431</td><td>Listings</td><td>leaver</td>
+<td>2026-03-26</td><td class="r">249</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21179</td><td>Checkout</td><td>inactive</td>
+<td>2026-03-26</td><td class="r">249</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I002272</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">249</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21287</td><td>Listings</td><td>inactive</td>
+<td>2026-03-26</td><td class="r">249</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21367</td><td>Data Platform</td><td>leaver</td>
+<td>2026-03-27</td><td class="r">248</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21165</td><td>Payments</td><td>inactive</td>
+<td>2026-03-27</td><td class="r">248</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20757</td><td>Listings</td><td>inactive</td>
+<td>2026-03-27</td><td class="r">248</td><td class="r">499</td></tr><tr><td>ATL</td><td>install</td><td>I004135</td><td>search</td><td>installed, unused</td>
+<td>2026-03-30</td><td class="r">245</td><td class="r">2,400</td></tr><tr><td>ORB</td><td>install</td><td>I000252</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">245</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I000253</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">245</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20887</td><td>Search</td><td>inactive</td>
+<td>2026-03-31</td><td class="r">244</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I001720</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">244</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I001721</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">244</td><td class="r">350</td></tr><tr><td>CNF</td><td>named_user</td><td>U21388</td><td>Data Platform</td><td>leaver</td>
+<td>2026-03-31</td><td class="r">244</td><td class="r">72</td></tr><tr><td>CNF</td><td>named_user</td><td>U21467</td><td>Search</td><td>leaver</td>
+<td>2026-03-31</td><td class="r">244</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21489</td><td>Search</td><td>inactive</td>
+<td>2026-03-31</td><td class="r">244</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21618</td><td>Listings</td><td>leaver</td>
+<td>2026-04-01</td><td class="r">243</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21169</td><td>Checkout</td><td>inactive</td>
+<td>2026-04-01</td><td class="r">243</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20248</td><td>Listings</td><td>inactive</td>
+<td>2026-04-02</td><td class="r">242</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21140</td><td>Comms</td><td>inactive</td>
+<td>2026-04-02</td><td class="r">242</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U20404</td><td>Listings</td><td>leaver</td>
+<td>2026-04-02</td><td class="r">242</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21638</td><td>Comms</td><td>leaver</td>
+<td>2026-04-03</td><td class="r">241</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I003963</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">241</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I004795</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">241</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I003962</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">241</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I004796</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">241</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20135</td><td>Data Platform</td><td>inactive</td>
+<td>2026-04-03</td><td class="r">241</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20138</td><td>Seller</td><td>inactive</td>
+<td>2026-04-03</td><td class="r">241</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I002532</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">240</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I002531</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">240</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I002098</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">239</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I002097</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">239</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21249</td><td>Seller</td><td>inactive</td>
+<td>2026-04-07</td><td class="r">237</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21026</td><td>Payments</td><td>leaver</td>
+<td>2026-04-07</td><td class="r">237</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21088</td><td>Data Platform</td><td>leaver</td>
+<td>2026-04-08</td><td class="r">236</td><td class="r">72</td></tr><tr><td>ORB</td><td>install</td><td>I003746</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">236</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I003747</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">236</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20449</td><td>Search</td><td>inactive</td>
+<td>2026-04-08</td><td class="r">236</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U20633</td><td>Checkout</td><td>leaver</td>
+<td>2026-04-08</td><td class="r">236</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20879</td><td>Data Platform</td><td>inactive</td>
+<td>2026-04-08</td><td class="r">236</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21761</td><td>Identity</td><td>leaver</td>
+<td>2026-04-08</td><td class="r">236</td><td class="r">72</td></tr><tr><td>ATL</td><td>install</td><td>I003748</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">236</td><td class="r">2,400</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21576</td><td>Checkout</td><td>inactive</td>
+<td>2026-04-09</td><td class="r">235</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20237</td><td>Listings</td><td>inactive</td>
+<td>2026-04-09</td><td class="r">235</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21349</td><td>Identity</td><td>leaver</td>
+<td>2026-04-09</td><td class="r">235</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21667</td><td>Payments</td><td>inactive</td>
+<td>2026-04-10</td><td class="r">234</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U20312</td><td>Checkout</td><td>leaver</td>
+<td>2026-04-10</td><td class="r">234</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20024</td><td>Identity</td><td>inactive</td>
+<td>2026-04-10</td><td class="r">234</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20858</td><td>Identity</td><td>inactive</td>
+<td>2026-04-10</td><td class="r">234</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I001498</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">233</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I001497</td><td>notifications</td><td>decommissioned host</td>
+<td>—</td><td class="r">233</td><td class="r">180</td></tr><tr><td>ATL</td><td>install</td><td>I001469</td><td>search</td><td>installed, unused</td>
+<td>2026-04-13</td><td class="r">231</td><td class="r">2,400</td></tr><tr><td>HLX</td><td>install</td><td>I000817</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">231</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I000816</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">231</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U21324</td><td>Checkout</td><td>leaver</td>
+<td>2026-04-13</td><td class="r">231</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21660</td><td>Search</td><td>leaver</td>
+<td>2026-04-13</td><td class="r">231</td><td class="r">499</td></tr><tr><td>ATL</td><td>install</td><td>I000818</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">231</td><td class="r">2,400</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21718</td><td>Search</td><td>leaver</td>
+<td>2026-04-14</td><td class="r">230</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I004673</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">230</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21620</td><td>Comms</td><td>inactive</td>
+<td>2026-04-14</td><td class="r">230</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21189</td><td>Listings</td><td>inactive</td>
+<td>2026-04-14</td><td class="r">230</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I004672</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">230</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U20587</td><td>Media</td><td>leaver</td>
+<td>2026-04-15</td><td class="r">229</td><td class="r">72</td></tr><tr><td>ATL</td><td>install</td><td>I005053</td><td>analytics</td><td>installed, unused</td>
+<td>2026-04-15</td><td class="r">229</td><td class="r">2,400</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21052</td><td>Seller</td><td>inactive</td>
+<td>2026-04-15</td><td class="r">229</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21011</td><td>Comms</td><td>leaver</td>
+<td>2026-04-15</td><td class="r">229</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21007</td><td>Identity</td><td>inactive</td>
+<td>2026-04-16</td><td class="r">228</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21401</td><td>Data Platform</td><td>inactive</td>
+<td>2026-04-16</td><td class="r">228</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20925</td><td>Comms</td><td>inactive</td>
+<td>2026-04-16</td><td class="r">228</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21467</td><td>Search</td><td>leaver</td>
+<td>2026-04-17</td><td class="r">227</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21770</td><td>Media</td><td>inactive</td>
+<td>2026-04-17</td><td class="r">227</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20423</td><td>Data Platform</td><td>inactive</td>
+<td>2026-04-17</td><td class="r">227</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I003405</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">227</td><td class="r">180</td></tr><tr><td>ATL</td><td>install</td><td>I003407</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">227</td><td class="r">2,400</td></tr><tr><td>HLX</td><td>install</td><td>I003406</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">227</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21433</td><td>Comms</td><td>inactive</td>
+<td>2026-04-17</td><td class="r">227</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20436</td><td>Seller</td><td>inactive</td>
+<td>2026-04-20</td><td class="r">224</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21753</td><td>Search</td><td>leaver</td>
+<td>2026-04-21</td><td class="r">223</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21383</td><td>Payments</td><td>inactive</td>
+<td>2026-04-22</td><td class="r">222</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I004782</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">222</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20496</td><td>Search</td><td>leaver</td>
+<td>2026-04-22</td><td class="r">222</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I004095</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">222</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I004783</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">222</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20651</td><td>Seller</td><td>inactive</td>
+<td>2026-04-22</td><td class="r">222</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20893</td><td>Listings</td><td>inactive</td>
+<td>2026-04-22</td><td class="r">222</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I004096</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">222</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20340</td><td>Media</td><td>inactive</td>
+<td>2026-04-23</td><td class="r">221</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I000702</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">221</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I000703</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">221</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I001861</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">220</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I001862</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">220</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I001299</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">220</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I001298</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">220</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21762</td><td>Payments</td><td>inactive</td>
+<td>2026-04-24</td><td class="r">220</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21319</td><td>Search</td><td>leaver</td>
+<td>2026-04-27</td><td class="r">217</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20764</td><td>Identity</td><td>inactive</td>
+<td>2026-04-27</td><td class="r">217</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I002483</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">217</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21299</td><td>Comms</td><td>inactive</td>
+<td>2026-04-27</td><td class="r">217</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21636</td><td>Data Platform</td><td>inactive</td>
+<td>2026-04-27</td><td class="r">217</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I002482</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">217</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20075</td><td>Payments</td><td>inactive</td>
+<td>2026-04-28</td><td class="r">216</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21566</td><td>Identity</td><td>inactive</td>
+<td>2026-04-28</td><td class="r">216</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21068</td><td>Data Platform</td><td>inactive</td>
+<td>2026-04-28</td><td class="r">216</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20422</td><td>Seller</td><td>inactive</td>
+<td>2026-04-28</td><td class="r">216</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21156</td><td>Search</td><td>inactive</td>
+<td>2026-04-29</td><td class="r">215</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I001790</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">215</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I001791</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">215</td><td class="r">350</td></tr><tr><td>CNF</td><td>named_user</td><td>U21026</td><td>Payments</td><td>leaver</td>
+<td>2026-04-29</td><td class="r">215</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21354</td><td>Data Platform</td><td>inactive</td>
+<td>2026-04-30</td><td class="r">214</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21738</td><td>Identity</td><td>leaver</td>
+<td>2026-04-30</td><td class="r">214</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21550</td><td>Identity</td><td>leaver</td>
+<td>2026-04-30</td><td class="r">214</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U20955</td><td>Identity</td><td>leaver</td>
+<td>2026-04-30</td><td class="r">214</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20057</td><td>Data Platform</td><td>inactive</td>
+<td>2026-05-01</td><td class="r">213</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20996</td><td>Comms</td><td>inactive</td>
+<td>2026-05-01</td><td class="r">213</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20064</td><td>Listings</td><td>inactive</td>
+<td>2026-05-01</td><td class="r">213</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20886</td><td>Checkout</td><td>inactive</td>
+<td>2026-05-01</td><td class="r">213</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I005217</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">211</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I005216</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">211</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21049</td><td>Media</td><td>leaver</td>
+<td>2026-05-04</td><td class="r">210</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I000141</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">209</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I003135</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">209</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I003134</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">209</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I000142</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">209</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21367</td><td>Data Platform</td><td>leaver</td>
+<td>2026-05-05</td><td class="r">209</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20194</td><td>Seller</td><td>leaver</td>
+<td>2026-05-05</td><td class="r">209</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U20779</td><td>Payments</td><td>leaver</td>
+<td>2026-05-05</td><td class="r">209</td><td class="r">72</td></tr><tr><td>HLX</td><td>install</td><td>I004820</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">208</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I004819</td><td>images</td><td>decommissioned host</td>
+<td>—</td><td class="r">208</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20578</td><td>Data Platform</td><td>inactive</td>
+<td>2026-05-06</td><td class="r">208</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21056</td><td>Comms</td><td>inactive</td>
+<td>2026-05-06</td><td class="r">208</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I001016</td><td>payments</td><td>decommissioned host</td>
+<td>—</td><td class="r">207</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I001015</td><td>payments</td><td>decommissioned host</td>
+<td>—</td><td class="r">207</td><td class="r">180</td></tr><tr><td>ORB</td><td>install</td><td>I003347</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">207</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I003348</td><td>identity</td><td>decommissioned host</td>
+<td>—</td><td class="r">207</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I003995</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">207</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I003996</td><td>analytics</td><td>decommissioned host</td>
+<td>—</td><td class="r">207</td><td class="r">350</td></tr><tr><td>CNF</td><td>named_user</td><td>U21617</td><td>Payments</td><td>leaver</td>
+<td>2026-05-07</td><td class="r">207</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21084</td><td>Payments</td><td>inactive</td>
+<td>2026-05-07</td><td class="r">207</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21209</td><td>Listings</td><td>leaver</td>
+<td>2026-05-07</td><td class="r">207</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21515</td><td>Media</td><td>inactive</td>
+<td>2026-05-08</td><td class="r">206</td><td class="r">499</td></tr><tr><td>CNF</td><td>named_user</td><td>U21531</td><td>Media</td><td>leaver</td>
+<td>2026-05-08</td><td class="r">206</td><td class="r">72</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21324</td><td>Checkout</td><td>leaver</td>
+<td>2026-05-08</td><td class="r">206</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I002479</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">206</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I002478</td><td>checkout-api</td><td>decommissioned host</td>
+<td>—</td><td class="r">206</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21159</td><td>Seller</td><td>inactive</td>
+<td>2026-05-08</td><td class="r">206</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I003164</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">204</td><td class="r">180</td></tr><tr><td>HLX</td><td>install</td><td>I003165</td><td>messaging</td><td>decommissioned host</td>
+<td>—</td><td class="r">204</td><td class="r">350</td></tr><tr><td>HLX</td><td>install</td><td>I004130</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">204</td><td class="r">350</td></tr><tr><td>ORB</td><td>install</td><td>I004129</td><td>listings</td><td>decommissioned host</td>
+<td>—</td><td class="r">204</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20144</td><td>Listings</td><td>inactive</td>
+<td>2026-05-11</td><td class="r">203</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20290</td><td>Payments</td><td>inactive</td>
+<td>2026-05-11</td><td class="r">203</td><td class="r">499</td></tr><tr><td>HLX</td><td>install</td><td>I001384</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">203</td><td class="r">350</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21315</td><td>Identity</td><td>inactive</td>
+<td>2026-05-11</td><td class="r">203</td><td class="r">499</td></tr><tr><td>ORB</td><td>install</td><td>I001383</td><td>seller-hub</td><td>decommissioned host</td>
+<td>—</td><td class="r">203</td><td class="r">180</td></tr><tr><td>CNF</td><td>named_user</td><td>U20718</td><td>Search</td><td>leaver</td>
+<td>2026-05-11</td><td class="r">203</td><td class="r">72</td></tr><tr><td>ORB</td><td>install</td><td>I001265</td><td>search</td><td>decommissioned host</td>
+<td>—</td><td class="r">202</td><td class="r">180</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20652</td><td>Checkout</td><td>inactive</td>
+<td>2026-05-12</td><td class="r">202</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U20832</td><td>Comms</td><td>inactive</td>
+<td>2026-05-12</td><td class="r">202</td><td class="r">499</td></tr><tr><td>QIDE</td><td>named_user</td><td>U21583</td><td>Listings</td><td>inactive</td>
+<td>2026-05-12</td><td class="r">202</td><td class="r">499</td></tr>
+</table><p class="note">Showing up to 500 rows, longest unused first.</p></div>
+
+<p class="note" style="margin-top:36px">Synthetic data for a fictional company · as at 30 Nov 2026 · CSV: <a href="exports/licence_position.csv">licence position</a>,
+<a href="exports/reclaim_candidates.csv">reclaim list</a>, <a href="exports/kpi_monthly.csv">monthly KPIs</a> · JSON under /api/</p></main>
+</body></html>

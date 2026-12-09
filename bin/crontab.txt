@@ -1,0 +1,11 @@
+# Install with: crontab bin/crontab.txt   (edit FLEET_HOME first)
+SHELL=/bin/bash
+FLEET_HOME=/opt/fleet-sam-itsm
+MAILTO=fleet-analytics@example.com
+
+# Nightly refresh after raw telemetry lands (02:00 UTC)
+15 2 * * *   cd $FLEET_HOME && ./bin/nightly_refresh.sh
+# Month-end KPI snapshot is part of the nightly run; rerun on the 1st at 06:00 for late-closing tickets
+0 6 1 * *    cd $FLEET_HOME && ./bin/nightly_refresh.sh
+# Keep the reporting app up (gunicorn); restarts it if the box rebooted
+@reboot      cd $FLEET_HOME && gunicorn -w 2 -b 0.0.0.0:5050 "webapp.app:app" --daemon --access-logfile logs/web_access.log

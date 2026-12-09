@@ -1,0 +1,969 @@
+product_code,kind,subject_id,team,reason,last_used,days_since_use,unit_cost_eur
+ATL,install,I000019,search,decommissioned host,,346,2400.00
+ATL,install,I000274,search,decommissioned host,,281,2400.00
+ATL,install,I000404,seller-hub,decommissioned host,,339,2400.00
+ATL,install,I000486,seller-hub,decommissioned host,,159,2400.00
+ATL,install,I000669,search,decommissioned host,,168,2400.00
+ATL,install,I000684,search,decommissioned host,,167,2400.00
+ATL,install,I000818,seller-hub,decommissioned host,,231,2400.00
+ATL,install,I001011,analytics,decommissioned host,,174,2400.00
+ATL,install,I001083,seller-hub,decommissioned host,,297,2400.00
+ATL,install,I001208,search,decommissioned host,,287,2400.00
+ATL,install,I001870,seller-hub,decommissioned host,,63,2400.00
+ATL,install,I001955,seller-hub,decommissioned host,,325,2400.00
+ATL,install,I002069,analytics,decommissioned host,,62,2400.00
+ATL,install,I002290,seller-hub,decommissioned host,,82,2400.00
+ATL,install,I002313,search,decommissioned host,,332,2400.00
+ATL,install,I002600,analytics,decommissioned host,,65,2400.00
+ATL,install,I002708,analytics,decommissioned host,,287,2400.00
+ATL,install,I002731,search,decommissioned host,,198,2400.00
+ATL,install,I002802,search,decommissioned host,,139,2400.00
+ATL,install,I003407,analytics,decommissioned host,,227,2400.00
+ATL,install,I003509,analytics,decommissioned host,,165,2400.00
+ATL,install,I003614,seller-hub,decommissioned host,,317,2400.00
+ATL,install,I003748,analytics,decommissioned host,,236,2400.00
+ATL,install,I004143,analytics,decommissioned host,,265,2400.00
+ATL,install,I004611,search,decommissioned host,,307,2400.00
+ATL,install,I004706,analytics,decommissioned host,,127,2400.00
+ATL,install,I004847,search,decommissioned host,,112,2400.00
+ATL,install,I004861,seller-hub,decommissioned host,,85,2400.00
+ATL,install,I005036,analytics,decommissioned host,,66,2400.00
+ATL,install,I000101,search,"installed, unused",2026-02-25,278,2400.00
+ATL,install,I000223,search,"installed, unused",2026-03-20,255,2400.00
+ATL,install,I000566,seller-hub,"installed, unused",2026-08-08,114,2400.00
+ATL,install,I001124,analytics,"installed, unused",2026-06-04,179,2400.00
+ATL,install,I001185,seller-hub,"installed, unused",2026-06-08,175,2400.00
+ATL,install,I001469,search,"installed, unused",2026-04-13,231,2400.00
+ATL,install,I001901,analytics,"installed, unused",2026-06-19,164,2400.00
+ATL,install,I002390,analytics,"installed, unused",2026-03-14,261,2400.00
+ATL,install,I002705,analytics,"installed, unused",2026-08-03,119,2400.00
+ATL,install,I003178,search,"installed, unused",2026-03-02,273,2400.00
+ATL,install,I003781,search,"installed, unused",2026-08-16,106,2400.00
+ATL,install,I003801,seller-hub,"installed, unused",2026-02-28,275,2400.00
+ATL,install,I004135,search,"installed, unused",2026-03-30,245,2400.00
+ATL,install,I004182,search,"installed, unused",2026-06-20,163,2400.00
+ATL,install,I004344,seller-hub,"installed, unused",2026-03-07,268,2400.00
+ATL,install,I004430,analytics,"installed, unused",2026-06-10,173,2400.00
+ATL,install,I004964,analytics,"installed, unused",2026-02-17,286,2400.00
+ATL,install,I005053,analytics,"installed, unused",2026-04-15,229,2400.00
+ATL,install,I005281,analytics,"installed, unused",2026-02-11,292,2400.00
+CNF,named_user,U20060,Comms,leaver,2026-01-06,328,72.00
+CNF,named_user,U20065,Listings,leaver,2026-07-06,147,72.00
+CNF,named_user,U20079,Checkout,leaver,2026-02-24,279,72.00
+CNF,named_user,U20120,Checkout,leaver,2026-06-24,159,72.00
+CNF,named_user,U20132,Media,leaver,2026-07-14,139,72.00
+CNF,named_user,U20158,Seller,leaver,2026-07-28,125,72.00
+CNF,named_user,U20162,Media,leaver,2026-01-15,319,72.00
+CNF,named_user,U20178,Checkout,leaver,2026-03-13,262,72.00
+CNF,named_user,U20194,Seller,leaver,2026-07-06,147,72.00
+CNF,named_user,U20195,Checkout,leaver,2026-03-24,251,72.00
+CNF,named_user,U20250,Search,leaver,2026-05-29,185,72.00
+CNF,named_user,U20293,Identity,leaver,2026-07-31,122,72.00
+CNF,named_user,U20311,Search,leaver,2026-01-02,332,72.00
+CNF,named_user,U20312,Checkout,leaver,2026-04-10,234,72.00
+CNF,named_user,U20339,Checkout,leaver,2026-08-21,101,72.00
+CNF,named_user,U20388,Media,leaver,2026-01-05,329,72.00
+CNF,named_user,U20389,Payments,leaver,2026-02-13,290,72.00
+CNF,named_user,U20404,Listings,leaver,2026-04-02,242,72.00
+CNF,named_user,U20440,Listings,leaver,2026-07-29,124,72.00
+CNF,named_user,U20441,Comms,leaver,2026-06-03,180,72.00
+CNF,named_user,U20478,Comms,leaver,2026-07-15,138,72.00
+CNF,named_user,U20479,Payments,leaver,2026-07-29,124,72.00
+CNF,named_user,U20493,Comms,leaver,2026-02-13,290,72.00
+CNF,named_user,U20496,Search,leaver,2026-02-09,294,72.00
+CNF,named_user,U20499,Search,leaver,2026-08-12,110,72.00
+CNF,named_user,U20502,Comms,leaver,2026-02-24,279,72.00
+CNF,named_user,U20504,Seller,leaver,2026-06-05,178,72.00
+CNF,named_user,U20507,Payments,leaver,2026-06-10,173,72.00
+CNF,named_user,U20525,Identity,leaver,2026-07-29,124,72.00
+CNF,named_user,U20544,Seller,leaver,2026-06-09,174,72.00
+CNF,named_user,U20571,Listings,leaver,2026-08-13,109,72.00
+CNF,named_user,U20575,Comms,leaver,2026-07-07,146,72.00
+CNF,named_user,U20580,Seller,leaver,2026-07-08,145,72.00
+CNF,named_user,U20587,Media,leaver,2026-04-15,229,72.00
+CNF,named_user,U20594,Payments,leaver,2026-06-12,171,72.00
+CNF,named_user,U20633,Checkout,leaver,2026-04-08,236,72.00
+CNF,named_user,U20647,Search,leaver,2026-02-13,290,72.00
+CNF,named_user,U20672,Data Platform,leaver,2026-01-13,321,72.00
+CNF,named_user,U20674,Data Platform,leaver,2026-06-17,166,72.00
+CNF,named_user,U20684,Checkout,leaver,2026-02-18,285,72.00
+CNF,named_user,U20700,Comms,leaver,2026-02-27,276,72.00
+CNF,named_user,U20709,Media,leaver,2026-08-19,103,72.00
+CNF,named_user,U20718,Search,leaver,2026-05-11,203,72.00
+CNF,named_user,U20737,Data Platform,leaver,2026-05-26,188,72.00
+CNF,named_user,U20765,Comms,leaver,2026-05-15,199,72.00
+CNF,named_user,U20774,Search,leaver,2026-03-19,256,72.00
+CNF,named_user,U20779,Payments,leaver,2026-05-05,209,72.00
+CNF,named_user,U20781,Listings,leaver,2026-02-03,300,72.00
+CNF,named_user,U20803,Identity,leaver,2026-05-14,200,72.00
+CNF,named_user,U20806,Media,leaver,2026-02-25,278,72.00
+CNF,named_user,U20807,Seller,leaver,2026-08-11,111,72.00
+CNF,named_user,U20840,Identity,leaver,2026-08-06,116,72.00
+CNF,named_user,U20873,Data Platform,leaver,2026-07-03,150,72.00
+CNF,named_user,U20899,Listings,leaver,2026-06-15,168,72.00
+CNF,named_user,U20955,Identity,leaver,2026-04-30,214,72.00
+CNF,named_user,U20963,Comms,leaver,2026-03-20,255,72.00
+CNF,named_user,U20973,Checkout,leaver,2026-07-24,129,72.00
+CNF,named_user,U20979,Listings,leaver,2026-03-12,263,72.00
+CNF,named_user,U21009,Comms,leaver,2026-01-22,312,72.00
+CNF,named_user,U21011,Comms,leaver,2026-04-15,229,72.00
+CNF,named_user,U21026,Payments,leaver,2026-04-29,215,72.00
+CNF,named_user,U21034,Data Platform,leaver,2026-03-17,258,72.00
+CNF,named_user,U21040,Search,leaver,2026-07-17,136,72.00
+CNF,named_user,U21042,Data Platform,leaver,2026-06-18,165,72.00
+CNF,named_user,U21049,Media,leaver,2026-02-27,276,72.00
+CNF,named_user,U21088,Data Platform,leaver,2026-04-08,236,72.00
+CNF,named_user,U21129,Seller,leaver,2026-06-23,160,72.00
+CNF,named_user,U21134,Data Platform,leaver,2026-02-11,292,72.00
+CNF,named_user,U21143,Listings,leaver,2026-07-31,122,72.00
+CNF,named_user,U21146,Seller,leaver,2026-02-17,286,72.00
+CNF,named_user,U21157,Identity,leaver,2026-02-20,283,72.00
+CNF,named_user,U21171,Checkout,leaver,2026-06-24,159,72.00
+CNF,named_user,U21186,Checkout,leaver,2026-01-06,328,72.00
+CNF,named_user,U21205,Listings,leaver,2026-06-24,159,72.00
+CNF,named_user,U21209,Listings,leaver,2026-05-07,207,72.00
+CNF,named_user,U21221,Seller,leaver,2026-03-16,259,72.00
+CNF,named_user,U21233,Comms,leaver,2026-07-20,133,72.00
+CNF,named_user,U21288,Search,leaver,2026-07-16,137,72.00
+CNF,named_user,U21293,Comms,leaver,2026-03-02,273,72.00
+CNF,named_user,U21311,Search,leaver,2026-01-12,322,72.00
+CNF,named_user,U21319,Search,leaver,2026-04-27,217,72.00
+CNF,named_user,U21324,Checkout,leaver,2026-04-13,231,72.00
+CNF,named_user,U21326,Seller,leaver,2026-07-02,151,72.00
+CNF,named_user,U21349,Identity,leaver,2026-04-09,235,72.00
+CNF,named_user,U21367,Data Platform,leaver,2026-03-27,248,72.00
+CNF,named_user,U21384,Payments,leaver,2026-06-17,166,72.00
+CNF,named_user,U21388,Data Platform,leaver,2026-03-31,244,72.00
+CNF,named_user,U21403,Comms,leaver,2026-03-06,269,72.00
+CNF,named_user,U21409,Data Platform,leaver,2026-01-21,313,72.00
+CNF,named_user,U21429,Data Platform,leaver,2026-01-06,328,72.00
+CNF,named_user,U21431,Listings,leaver,2026-06-10,173,72.00
+CNF,named_user,U21459,Search,leaver,2026-03-06,269,72.00
+CNF,named_user,U21467,Search,leaver,2026-03-31,244,72.00
+CNF,named_user,U21531,Media,leaver,2026-05-08,206,72.00
+CNF,named_user,U21533,Comms,leaver,2026-03-24,251,72.00
+CNF,named_user,U21545,Search,leaver,2026-01-15,319,72.00
+CNF,named_user,U21550,Identity,leaver,2026-07-17,136,72.00
+CNF,named_user,U21567,Seller,leaver,2026-03-23,252,72.00
+CNF,named_user,U21588,Data Platform,leaver,2026-06-12,171,72.00
+CNF,named_user,U21605,Data Platform,leaver,2026-06-03,180,72.00
+CNF,named_user,U21613,Identity,leaver,2026-06-18,165,72.00
+CNF,named_user,U21617,Payments,leaver,2026-05-07,207,72.00
+CNF,named_user,U21618,Listings,leaver,2026-04-01,243,72.00
+CNF,named_user,U21638,Comms,leaver,2026-01-30,304,72.00
+CNF,named_user,U21660,Search,leaver,2026-05-29,185,72.00
+CNF,named_user,U21677,Payments,leaver,2026-07-15,138,72.00
+CNF,named_user,U21718,Search,leaver,2026-02-26,277,72.00
+CNF,named_user,U21732,Seller,leaver,2026-02-10,293,72.00
+CNF,named_user,U21738,Identity,leaver,2026-04-30,214,72.00
+CNF,named_user,U21753,Search,leaver,2026-02-18,285,72.00
+CNF,named_user,U21761,Identity,leaver,2026-04-08,236,72.00
+CNF,named_user,U21783,Listings,leaver,2026-01-15,319,72.00
+HLX,install,I000010,checkout-api,decommissioned host,,257,350.00
+HLX,install,I000018,search,decommissioned host,,346,350.00
+HLX,install,I000032,identity,decommissioned host,,51,350.00
+HLX,install,I000048,images,decommissioned host,,299,350.00
+HLX,install,I000075,search,decommissioned host,,47,350.00
+HLX,install,I000118,checkout-api,decommissioned host,,179,350.00
+HLX,install,I000142,checkout-api,decommissioned host,,209,350.00
+HLX,install,I000211,checkout-api,decommissioned host,,274,350.00
+HLX,install,I000251,search,decommissioned host,,312,350.00
+HLX,install,I000253,messaging,decommissioned host,,245,350.00
+HLX,install,I000273,search,decommissioned host,,281,350.00
+HLX,install,I000293,checkout-api,decommissioned host,,299,350.00
+HLX,install,I000346,seller-hub,decommissioned host,,149,350.00
+HLX,install,I000368,payments,decommissioned host,,338,350.00
+HLX,install,I000403,seller-hub,decommissioned host,,339,350.00
+HLX,install,I000425,search,decommissioned host,,54,350.00
+HLX,install,I000442,checkout-api,decommissioned host,,125,350.00
+HLX,install,I000449,payments,decommissioned host,,194,350.00
+HLX,install,I000485,seller-hub,decommissioned host,,159,350.00
+HLX,install,I000523,listings,decommissioned host,,77,350.00
+HLX,install,I000574,identity,decommissioned host,,252,350.00
+HLX,install,I000589,checkout-api,decommissioned host,,116,350.00
+HLX,install,I000595,identity,decommissioned host,,59,350.00
+HLX,install,I000601,listings,decommissioned host,,288,350.00
+HLX,install,I000605,checkout-api,decommissioned host,,306,350.00
+HLX,install,I000628,search,decommissioned host,,335,350.00
+HLX,install,I000636,seller-hub,decommissioned host,,177,350.00
+HLX,install,I000638,identity,decommissioned host,,39,350.00
+HLX,install,I000668,search,decommissioned host,,168,350.00
+HLX,install,I000683,search,decommissioned host,,167,350.00
+HLX,install,I000703,checkout-api,decommissioned host,,221,350.00
+HLX,install,I000712,identity,decommissioned host,,83,350.00
+HLX,install,I000718,seller-hub,decommissioned host,,51,350.00
+HLX,install,I000731,images,decommissioned host,,284,350.00
+HLX,install,I000802,notifications,decommissioned host,,201,350.00
+HLX,install,I000817,seller-hub,decommissioned host,,231,350.00
+HLX,install,I000826,checkout-api,decommissioned host,,94,350.00
+HLX,install,I000854,search,decommissioned host,,196,350.00
+HLX,install,I000888,messaging,decommissioned host,,329,350.00
+HLX,install,I000923,search,decommissioned host,,85,350.00
+HLX,install,I000937,checkout-api,decommissioned host,,300,350.00
+HLX,install,I000946,images,decommissioned host,,154,350.00
+HLX,install,I001010,analytics,decommissioned host,,174,350.00
+HLX,install,I001016,payments,decommissioned host,,207,350.00
+HLX,install,I001029,checkout-api,decommissioned host,,334,350.00
+HLX,install,I001057,search,decommissioned host,,66,350.00
+HLX,install,I001074,listings,decommissioned host,,337,350.00
+HLX,install,I001082,seller-hub,decommissioned host,,297,350.00
+HLX,install,I001131,checkout-api,decommissioned host,,272,350.00
+HLX,install,I001147,identity,decommissioned host,,294,350.00
+HLX,install,I001207,search,decommissioned host,,287,350.00
+HLX,install,I001264,analytics,decommissioned host,,331,350.00
+HLX,install,I001266,search,decommissioned host,,202,350.00
+HLX,install,I001268,checkout-api,decommissioned host,,340,350.00
+HLX,install,I001299,search,decommissioned host,,220,350.00
+HLX,install,I001333,checkout-api,decommissioned host,,63,350.00
+HLX,install,I001384,seller-hub,decommissioned host,,203,350.00
+HLX,install,I001386,seller-hub,decommissioned host,,133,350.00
+HLX,install,I001437,listings,decommissioned host,,149,350.00
+HLX,install,I001498,notifications,decommissioned host,,233,350.00
+HLX,install,I001582,notifications,decommissioned host,,315,350.00
+HLX,install,I001598,analytics,decommissioned host,,72,350.00
+HLX,install,I001600,messaging,decommissioned host,,86,350.00
+HLX,install,I001604,identity,decommissioned host,,298,350.00
+HLX,install,I001653,identity,decommissioned host,,115,350.00
+HLX,install,I001698,images,decommissioned host,,44,350.00
+HLX,install,I001719,search,decommissioned host,,268,350.00
+HLX,install,I001721,messaging,decommissioned host,,244,350.00
+HLX,install,I001723,payments,decommissioned host,,133,350.00
+HLX,install,I001729,payments,decommissioned host,,109,350.00
+HLX,install,I001739,payments,decommissioned host,,25,350.00
+HLX,install,I001750,listings,decommissioned host,,325,350.00
+HLX,install,I001791,listings,decommissioned host,,215,350.00
+HLX,install,I001797,images,decommissioned host,,312,350.00
+HLX,install,I001816,search,decommissioned host,,124,350.00
+HLX,install,I001862,messaging,decommissioned host,,220,350.00
+HLX,install,I001869,seller-hub,decommissioned host,,63,350.00
+HLX,install,I001919,listings,decommissioned host,,88,350.00
+HLX,install,I001954,seller-hub,decommissioned host,,325,350.00
+HLX,install,I001959,seller-hub,decommissioned host,,340,350.00
+HLX,install,I001986,notifications,decommissioned host,,250,350.00
+HLX,install,I002000,notifications,decommissioned host,,187,350.00
+HLX,install,I002006,messaging,decommissioned host,,305,350.00
+HLX,install,I002013,identity,decommissioned host,,350,350.00
+HLX,install,I002022,messaging,decommissioned host,,328,350.00
+HLX,install,I002062,messaging,decommissioned host,,29,350.00
+HLX,install,I002068,analytics,decommissioned host,,62,350.00
+HLX,install,I002073,analytics,decommissioned host,,185,350.00
+HLX,install,I002075,payments,decommissioned host,,321,350.00
+HLX,install,I002093,checkout-api,decommissioned host,,326,350.00
+HLX,install,I002098,search,decommissioned host,,239,350.00
+HLX,install,I002130,checkout-api,decommissioned host,,26,350.00
+HLX,install,I002194,seller-hub,decommissioned host,,287,350.00
+HLX,install,I002207,listings,decommissioned host,,282,350.00
+HLX,install,I002217,payments,decommissioned host,,78,350.00
+HLX,install,I002242,listings,decommissioned host,,85,350.00
+HLX,install,I002247,identity,decommissioned host,,158,350.00
+HLX,install,I002273,messaging,decommissioned host,,249,350.00
+HLX,install,I002289,seller-hub,decommissioned host,,82,350.00
+HLX,install,I002312,search,decommissioned host,,332,350.00
+HLX,install,I002315,images,decommissioned host,,91,350.00
+HLX,install,I002334,notifications,decommissioned host,,262,350.00
+HLX,install,I002350,search,decommissioned host,,196,350.00
+HLX,install,I002356,payments,decommissioned host,,135,350.00
+HLX,install,I002476,listings,decommissioned host,,30,350.00
+HLX,install,I002479,checkout-api,decommissioned host,,206,350.00
+HLX,install,I002483,listings,decommissioned host,,217,350.00
+HLX,install,I002499,identity,decommissioned host,,341,350.00
+HLX,install,I002532,identity,decommissioned host,,240,350.00
+HLX,install,I002551,notifications,decommissioned host,,313,350.00
+HLX,install,I002557,images,decommissioned host,,250,350.00
+HLX,install,I002575,notifications,decommissioned host,,296,350.00
+HLX,install,I002599,analytics,decommissioned host,,65,350.00
+HLX,install,I002616,search,decommissioned host,,112,350.00
+HLX,install,I002652,identity,decommissioned host,,52,350.00
+HLX,install,I002654,listings,decommissioned host,,160,350.00
+HLX,install,I002702,checkout-api,decommissioned host,,309,350.00
+HLX,install,I002707,analytics,decommissioned host,,287,350.00
+HLX,install,I002730,search,decommissioned host,,198,350.00
+HLX,install,I002769,analytics,decommissioned host,,126,350.00
+HLX,install,I002792,messaging,decommissioned host,,323,350.00
+HLX,install,I002801,search,decommissioned host,,139,350.00
+HLX,install,I002865,seller-hub,decommissioned host,,159,350.00
+HLX,install,I002875,messaging,decommissioned host,,89,350.00
+HLX,install,I002892,analytics,decommissioned host,,82,350.00
+HLX,install,I002902,images,decommissioned host,,250,350.00
+HLX,install,I002926,seller-hub,decommissioned host,,133,350.00
+HLX,install,I003001,identity,decommissioned host,,145,350.00
+HLX,install,I003068,analytics,decommissioned host,,142,350.00
+HLX,install,I003117,payments,decommissioned host,,195,350.00
+HLX,install,I003127,messaging,decommissioned host,,353,350.00
+HLX,install,I003129,search,decommissioned host,,106,350.00
+HLX,install,I003135,seller-hub,decommissioned host,,209,350.00
+HLX,install,I003146,images,decommissioned host,,330,350.00
+HLX,install,I003165,messaging,decommissioned host,,204,350.00
+HLX,install,I003180,analytics,decommissioned host,,254,350.00
+HLX,install,I003182,notifications,decommissioned host,,62,350.00
+HLX,install,I003249,images,decommissioned host,,128,350.00
+HLX,install,I003282,messaging,decommissioned host,,145,350.00
+HLX,install,I003348,identity,decommissioned host,,207,350.00
+HLX,install,I003350,payments,decommissioned host,,69,350.00
+HLX,install,I003356,checkout-api,decommissioned host,,286,350.00
+HLX,install,I003364,checkout-api,decommissioned host,,178,350.00
+HLX,install,I003396,messaging,decommissioned host,,330,350.00
+HLX,install,I003406,analytics,decommissioned host,,227,350.00
+HLX,install,I003422,listings,decommissioned host,,125,350.00
+HLX,install,I003508,analytics,decommissioned host,,165,350.00
+HLX,install,I003548,identity,decommissioned host,,91,350.00
+HLX,install,I003563,checkout-api,decommissioned host,,284,350.00
+HLX,install,I003576,images,decommissioned host,,109,350.00
+HLX,install,I003613,seller-hub,decommissioned host,,317,350.00
+HLX,install,I003647,identity,decommissioned host,,342,350.00
+HLX,install,I003654,listings,decommissioned host,,100,350.00
+HLX,install,I003656,messaging,decommissioned host,,296,350.00
+HLX,install,I003685,messaging,decommissioned host,,299,350.00
+HLX,install,I003719,notifications,decommissioned host,,288,350.00
+HLX,install,I003729,analytics,decommissioned host,,178,350.00
+HLX,install,I003747,analytics,decommissioned host,,236,350.00
+HLX,install,I003783,search,decommissioned host,,63,350.00
+HLX,install,I003793,identity,decommissioned host,,306,350.00
+HLX,install,I003845,seller-hub,decommissioned host,,25,350.00
+HLX,install,I003853,images,decommissioned host,,192,350.00
+HLX,install,I003861,checkout-api,decommissioned host,,261,350.00
+HLX,install,I003872,notifications,decommissioned host,,156,350.00
+HLX,install,I003874,search,decommissioned host,,265,350.00
+HLX,install,I003883,images,decommissioned host,,97,350.00
+HLX,install,I003901,identity,decommissioned host,,127,350.00
+HLX,install,I003930,listings,decommissioned host,,307,350.00
+HLX,install,I003963,listings,decommissioned host,,241,350.00
+HLX,install,I003996,analytics,decommissioned host,,207,350.00
+HLX,install,I004003,checkout-api,decommissioned host,,60,350.00
+HLX,install,I004016,search,decommissioned host,,79,350.00
+HLX,install,I004027,listings,decommissioned host,,155,350.00
+HLX,install,I004045,images,decommissioned host,,347,350.00
+HLX,install,I004092,search,decommissioned host,,261,350.00
+HLX,install,I004094,messaging,decommissioned host,,108,350.00
+HLX,install,I004096,checkout-api,decommissioned host,,222,350.00
+HLX,install,I004118,payments,decommissioned host,,88,350.00
+HLX,install,I004130,listings,decommissioned host,,204,350.00
+HLX,install,I004142,analytics,decommissioned host,,265,350.00
+HLX,install,I004145,listings,decommissioned host,,280,350.00
+HLX,install,I004190,payments,decommissioned host,,157,350.00
+HLX,install,I004195,messaging,decommissioned host,,104,350.00
+HLX,install,I004218,payments,decommissioned host,,157,350.00
+HLX,install,I004314,analytics,decommissioned host,,175,350.00
+HLX,install,I004352,checkout-api,decommissioned host,,121,350.00
+HLX,install,I004382,payments,decommissioned host,,168,350.00
+HLX,install,I004393,listings,decommissioned host,,278,350.00
+HLX,install,I004408,images,decommissioned host,,144,350.00
+HLX,install,I004410,listings,decommissioned host,,112,350.00
+HLX,install,I004427,listings,decommissioned host,,252,350.00
+HLX,install,I004439,search,decommissioned host,,264,350.00
+HLX,install,I004541,messaging,decommissioned host,,105,350.00
+HLX,install,I004600,images,decommissioned host,,277,350.00
+HLX,install,I004602,notifications,decommissioned host,,78,350.00
+HLX,install,I004610,search,decommissioned host,,307,350.00
+HLX,install,I004639,notifications,decommissioned host,,252,350.00
+HLX,install,I004673,identity,decommissioned host,,230,350.00
+HLX,install,I004679,seller-hub,decommissioned host,,316,350.00
+HLX,install,I004705,analytics,decommissioned host,,127,350.00
+HLX,install,I004728,listings,decommissioned host,,88,350.00
+HLX,install,I004750,messaging,decommissioned host,,312,350.00
+HLX,install,I004758,notifications,decommissioned host,,113,350.00
+HLX,install,I004783,listings,decommissioned host,,222,350.00
+HLX,install,I004796,notifications,decommissioned host,,241,350.00
+HLX,install,I004808,analytics,decommissioned host,,274,350.00
+HLX,install,I004815,analytics,decommissioned host,,32,350.00
+HLX,install,I004820,images,decommissioned host,,208,350.00
+HLX,install,I004822,payments,decommissioned host,,276,350.00
+HLX,install,I004846,search,decommissioned host,,112,350.00
+HLX,install,I004860,seller-hub,decommissioned host,,85,350.00
+HLX,install,I004877,seller-hub,decommissioned host,,290,350.00
+HLX,install,I004903,messaging,decommissioned host,,63,350.00
+HLX,install,I004911,listings,decommissioned host,,89,350.00
+HLX,install,I004954,messaging,decommissioned host,,345,350.00
+HLX,install,I004961,identity,decommissioned host,,34,350.00
+HLX,install,I005005,search,decommissioned host,,295,350.00
+HLX,install,I005035,analytics,decommissioned host,,66,350.00
+HLX,install,I005073,checkout-api,decommissioned host,,249,350.00
+HLX,install,I005093,search,decommissioned host,,350,350.00
+HLX,install,I005102,identity,decommissioned host,,145,350.00
+HLX,install,I005108,listings,decommissioned host,,199,350.00
+HLX,install,I005126,analytics,decommissioned host,,322,350.00
+HLX,install,I005148,listings,decommissioned host,,178,350.00
+HLX,install,I005167,payments,decommissioned host,,120,350.00
+HLX,install,I005217,identity,decommissioned host,,211,350.00
+HLX,install,I005227,messaging,decommissioned host,,261,350.00
+ORB,install,I000009,checkout-api,decommissioned host,,257,180.00
+ORB,install,I000017,search,decommissioned host,,346,180.00
+ORB,install,I000031,identity,decommissioned host,,51,180.00
+ORB,install,I000047,images,decommissioned host,,299,180.00
+ORB,install,I000074,search,decommissioned host,,47,180.00
+ORB,install,I000117,checkout-api,decommissioned host,,179,180.00
+ORB,install,I000141,checkout-api,decommissioned host,,209,180.00
+ORB,install,I000210,checkout-api,decommissioned host,,274,180.00
+ORB,install,I000250,search,decommissioned host,,312,180.00
+ORB,install,I000252,messaging,decommissioned host,,245,180.00
+ORB,install,I000272,search,decommissioned host,,281,180.00
+ORB,install,I000292,checkout-api,decommissioned host,,299,180.00
+ORB,install,I000345,seller-hub,decommissioned host,,149,180.00
+ORB,install,I000367,payments,decommissioned host,,338,180.00
+ORB,install,I000402,seller-hub,decommissioned host,,339,180.00
+ORB,install,I000424,search,decommissioned host,,54,180.00
+ORB,install,I000441,checkout-api,decommissioned host,,125,180.00
+ORB,install,I000448,payments,decommissioned host,,194,180.00
+ORB,install,I000484,seller-hub,decommissioned host,,159,180.00
+ORB,install,I000522,listings,decommissioned host,,77,180.00
+ORB,install,I000573,identity,decommissioned host,,252,180.00
+ORB,install,I000588,checkout-api,decommissioned host,,116,180.00
+ORB,install,I000594,identity,decommissioned host,,59,180.00
+ORB,install,I000600,listings,decommissioned host,,288,180.00
+ORB,install,I000604,checkout-api,decommissioned host,,306,180.00
+ORB,install,I000627,search,decommissioned host,,335,180.00
+ORB,install,I000635,seller-hub,decommissioned host,,177,180.00
+ORB,install,I000637,identity,decommissioned host,,39,180.00
+ORB,install,I000667,search,decommissioned host,,168,180.00
+ORB,install,I000682,search,decommissioned host,,167,180.00
+ORB,install,I000702,checkout-api,decommissioned host,,221,180.00
+ORB,install,I000711,identity,decommissioned host,,83,180.00
+ORB,install,I000717,seller-hub,decommissioned host,,51,180.00
+ORB,install,I000730,images,decommissioned host,,284,180.00
+ORB,install,I000801,notifications,decommissioned host,,201,180.00
+ORB,install,I000816,seller-hub,decommissioned host,,231,180.00
+ORB,install,I000825,checkout-api,decommissioned host,,94,180.00
+ORB,install,I000853,search,decommissioned host,,196,180.00
+ORB,install,I000887,messaging,decommissioned host,,329,180.00
+ORB,install,I000922,search,decommissioned host,,85,180.00
+ORB,install,I000936,checkout-api,decommissioned host,,300,180.00
+ORB,install,I000945,images,decommissioned host,,154,180.00
+ORB,install,I001009,analytics,decommissioned host,,174,180.00
+ORB,install,I001015,payments,decommissioned host,,207,180.00
+ORB,install,I001028,checkout-api,decommissioned host,,334,180.00
+ORB,install,I001056,search,decommissioned host,,66,180.00
+ORB,install,I001073,listings,decommissioned host,,337,180.00
+ORB,install,I001081,seller-hub,decommissioned host,,297,180.00
+ORB,install,I001130,checkout-api,decommissioned host,,272,180.00
+ORB,install,I001146,identity,decommissioned host,,294,180.00
+ORB,install,I001206,search,decommissioned host,,287,180.00
+ORB,install,I001263,analytics,decommissioned host,,331,180.00
+ORB,install,I001265,search,decommissioned host,,202,180.00
+ORB,install,I001267,checkout-api,decommissioned host,,340,180.00
+ORB,install,I001298,search,decommissioned host,,220,180.00
+ORB,install,I001332,checkout-api,decommissioned host,,63,180.00
+ORB,install,I001383,seller-hub,decommissioned host,,203,180.00
+ORB,install,I001385,seller-hub,decommissioned host,,133,180.00
+ORB,install,I001436,listings,decommissioned host,,149,180.00
+ORB,install,I001497,notifications,decommissioned host,,233,180.00
+ORB,install,I001581,notifications,decommissioned host,,315,180.00
+ORB,install,I001597,analytics,decommissioned host,,72,180.00
+ORB,install,I001599,messaging,decommissioned host,,86,180.00
+ORB,install,I001603,identity,decommissioned host,,298,180.00
+ORB,install,I001652,identity,decommissioned host,,115,180.00
+ORB,install,I001697,images,decommissioned host,,44,180.00
+ORB,install,I001718,search,decommissioned host,,268,180.00
+ORB,install,I001720,messaging,decommissioned host,,244,180.00
+ORB,install,I001722,payments,decommissioned host,,133,180.00
+ORB,install,I001728,payments,decommissioned host,,109,180.00
+ORB,install,I001738,payments,decommissioned host,,25,180.00
+ORB,install,I001749,listings,decommissioned host,,325,180.00
+ORB,install,I001790,listings,decommissioned host,,215,180.00
+ORB,install,I001796,images,decommissioned host,,312,180.00
+ORB,install,I001815,search,decommissioned host,,124,180.00
+ORB,install,I001861,messaging,decommissioned host,,220,180.00
+ORB,install,I001868,seller-hub,decommissioned host,,63,180.00
+ORB,install,I001918,listings,decommissioned host,,88,180.00
+ORB,install,I001953,seller-hub,decommissioned host,,325,180.00
+ORB,install,I001958,seller-hub,decommissioned host,,340,180.00
+ORB,install,I001985,notifications,decommissioned host,,250,180.00
+ORB,install,I001999,notifications,decommissioned host,,187,180.00
+ORB,install,I002005,messaging,decommissioned host,,305,180.00
+ORB,install,I002012,identity,decommissioned host,,350,180.00
+ORB,install,I002021,messaging,decommissioned host,,328,180.00
+ORB,install,I002061,messaging,decommissioned host,,29,180.00
+ORB,install,I002067,analytics,decommissioned host,,62,180.00
+ORB,install,I002072,analytics,decommissioned host,,185,180.00
+ORB,install,I002074,payments,decommissioned host,,321,180.00
+ORB,install,I002092,checkout-api,decommissioned host,,326,180.00
+ORB,install,I002097,search,decommissioned host,,239,180.00
+ORB,install,I002129,checkout-api,decommissioned host,,26,180.00
+ORB,install,I002193,seller-hub,decommissioned host,,287,180.00
+ORB,install,I002206,listings,decommissioned host,,282,180.00
+ORB,install,I002216,payments,decommissioned host,,78,180.00
+ORB,install,I002241,listings,decommissioned host,,85,180.00
+ORB,install,I002246,identity,decommissioned host,,158,180.00
+ORB,install,I002272,messaging,decommissioned host,,249,180.00
+ORB,install,I002288,seller-hub,decommissioned host,,82,180.00
+ORB,install,I002311,search,decommissioned host,,332,180.00
+ORB,install,I002314,images,decommissioned host,,91,180.00
+ORB,install,I002333,notifications,decommissioned host,,262,180.00
+ORB,install,I002349,search,decommissioned host,,196,180.00
+ORB,install,I002355,payments,decommissioned host,,135,180.00
+ORB,install,I002475,listings,decommissioned host,,30,180.00
+ORB,install,I002478,checkout-api,decommissioned host,,206,180.00
+ORB,install,I002482,listings,decommissioned host,,217,180.00
+ORB,install,I002498,identity,decommissioned host,,341,180.00
+ORB,install,I002531,identity,decommissioned host,,240,180.00
+ORB,install,I002550,notifications,decommissioned host,,313,180.00
+ORB,install,I002556,images,decommissioned host,,250,180.00
+ORB,install,I002574,notifications,decommissioned host,,296,180.00
+ORB,install,I002598,analytics,decommissioned host,,65,180.00
+ORB,install,I002615,search,decommissioned host,,112,180.00
+ORB,install,I002651,identity,decommissioned host,,52,180.00
+ORB,install,I002653,listings,decommissioned host,,160,180.00
+ORB,install,I002701,checkout-api,decommissioned host,,309,180.00
+ORB,install,I002706,analytics,decommissioned host,,287,180.00
+ORB,install,I002729,search,decommissioned host,,198,180.00
+ORB,install,I002768,analytics,decommissioned host,,126,180.00
+ORB,install,I002791,messaging,decommissioned host,,323,180.00
+ORB,install,I002800,search,decommissioned host,,139,180.00
+ORB,install,I002864,seller-hub,decommissioned host,,159,180.00
+ORB,install,I002874,messaging,decommissioned host,,89,180.00
+ORB,install,I002891,analytics,decommissioned host,,82,180.00
+ORB,install,I002901,images,decommissioned host,,250,180.00
+ORB,install,I002925,seller-hub,decommissioned host,,133,180.00
+ORB,install,I003000,identity,decommissioned host,,145,180.00
+ORB,install,I003067,analytics,decommissioned host,,142,180.00
+ORB,install,I003116,payments,decommissioned host,,195,180.00
+ORB,install,I003126,messaging,decommissioned host,,353,180.00
+ORB,install,I003128,search,decommissioned host,,106,180.00
+ORB,install,I003134,seller-hub,decommissioned host,,209,180.00
+ORB,install,I003145,images,decommissioned host,,330,180.00
+ORB,install,I003164,messaging,decommissioned host,,204,180.00
+ORB,install,I003179,analytics,decommissioned host,,254,180.00
+ORB,install,I003181,notifications,decommissioned host,,62,180.00
+ORB,install,I003248,images,decommissioned host,,128,180.00
+ORB,install,I003281,messaging,decommissioned host,,145,180.00
+ORB,install,I003347,identity,decommissioned host,,207,180.00
+ORB,install,I003349,payments,decommissioned host,,69,180.00
+ORB,install,I003355,checkout-api,decommissioned host,,286,180.00
+ORB,install,I003363,checkout-api,decommissioned host,,178,180.00
+ORB,install,I003395,messaging,decommissioned host,,330,180.00
+ORB,install,I003405,analytics,decommissioned host,,227,180.00
+ORB,install,I003421,listings,decommissioned host,,125,180.00
+ORB,install,I003507,analytics,decommissioned host,,165,180.00
+ORB,install,I003547,identity,decommissioned host,,91,180.00
+ORB,install,I003562,checkout-api,decommissioned host,,284,180.00
+ORB,install,I003575,images,decommissioned host,,109,180.00
+ORB,install,I003612,seller-hub,decommissioned host,,317,180.00
+ORB,install,I003646,identity,decommissioned host,,342,180.00
+ORB,install,I003653,listings,decommissioned host,,100,180.00
+ORB,install,I003655,messaging,decommissioned host,,296,180.00
+ORB,install,I003684,messaging,decommissioned host,,299,180.00
+ORB,install,I003718,notifications,decommissioned host,,288,180.00
+ORB,install,I003728,analytics,decommissioned host,,178,180.00
+ORB,install,I003746,analytics,decommissioned host,,236,180.00
+ORB,install,I003782,search,decommissioned host,,63,180.00
+ORB,install,I003792,identity,decommissioned host,,306,180.00
+ORB,install,I003844,seller-hub,decommissioned host,,25,180.00
+ORB,install,I003852,images,decommissioned host,,192,180.00
+ORB,install,I003860,checkout-api,decommissioned host,,261,180.00
+ORB,install,I003871,notifications,decommissioned host,,156,180.00
+ORB,install,I003873,search,decommissioned host,,265,180.00
+ORB,install,I003882,images,decommissioned host,,97,180.00
+ORB,install,I003900,identity,decommissioned host,,127,180.00
+ORB,install,I003929,listings,decommissioned host,,307,180.00
+ORB,install,I003962,listings,decommissioned host,,241,180.00
+ORB,install,I003995,analytics,decommissioned host,,207,180.00
+ORB,install,I004002,checkout-api,decommissioned host,,60,180.00
+ORB,install,I004015,search,decommissioned host,,79,180.00
+ORB,install,I004026,listings,decommissioned host,,155,180.00
+ORB,install,I004044,images,decommissioned host,,347,180.00
+ORB,install,I004091,search,decommissioned host,,261,180.00
+ORB,install,I004093,messaging,decommissioned host,,108,180.00
+ORB,install,I004095,checkout-api,decommissioned host,,222,180.00
+ORB,install,I004117,payments,decommissioned host,,88,180.00
+ORB,install,I004129,listings,decommissioned host,,204,180.00
+ORB,install,I004141,analytics,decommissioned host,,265,180.00
+ORB,install,I004144,listings,decommissioned host,,280,180.00
+ORB,install,I004189,payments,decommissioned host,,157,180.00
+ORB,install,I004194,messaging,decommissioned host,,104,180.00
+ORB,install,I004217,payments,decommissioned host,,157,180.00
+ORB,install,I004313,analytics,decommissioned host,,175,180.00
+ORB,install,I004351,checkout-api,decommissioned host,,121,180.00
+ORB,install,I004381,payments,decommissioned host,,168,180.00
+ORB,install,I004392,listings,decommissioned host,,278,180.00
+ORB,install,I004407,images,decommissioned host,,144,180.00
+ORB,install,I004409,listings,decommissioned host,,112,180.00
+ORB,install,I004426,listings,decommissioned host,,252,180.00
+ORB,install,I004438,search,decommissioned host,,264,180.00
+ORB,install,I004540,messaging,decommissioned host,,105,180.00
+ORB,install,I004599,images,decommissioned host,,277,180.00
+ORB,install,I004601,notifications,decommissioned host,,78,180.00
+ORB,install,I004609,search,decommissioned host,,307,180.00
+ORB,install,I004638,notifications,decommissioned host,,252,180.00
+ORB,install,I004672,identity,decommissioned host,,230,180.00
+ORB,install,I004678,seller-hub,decommissioned host,,316,180.00
+ORB,install,I004704,analytics,decommissioned host,,127,180.00
+ORB,install,I004727,listings,decommissioned host,,88,180.00
+ORB,install,I004749,messaging,decommissioned host,,312,180.00
+ORB,install,I004757,notifications,decommissioned host,,113,180.00
+ORB,install,I004782,listings,decommissioned host,,222,180.00
+ORB,install,I004795,notifications,decommissioned host,,241,180.00
+ORB,install,I004807,analytics,decommissioned host,,274,180.00
+ORB,install,I004814,analytics,decommissioned host,,32,180.00
+ORB,install,I004819,images,decommissioned host,,208,180.00
+ORB,install,I004821,payments,decommissioned host,,276,180.00
+ORB,install,I004845,search,decommissioned host,,112,180.00
+ORB,install,I004859,seller-hub,decommissioned host,,85,180.00
+ORB,install,I004876,seller-hub,decommissioned host,,290,180.00
+ORB,install,I004902,messaging,decommissioned host,,63,180.00
+ORB,install,I004910,listings,decommissioned host,,89,180.00
+ORB,install,I004953,messaging,decommissioned host,,345,180.00
+ORB,install,I004960,identity,decommissioned host,,34,180.00
+ORB,install,I005004,search,decommissioned host,,295,180.00
+ORB,install,I005034,analytics,decommissioned host,,66,180.00
+ORB,install,I005072,checkout-api,decommissioned host,,249,180.00
+ORB,install,I005092,search,decommissioned host,,350,180.00
+ORB,install,I005101,identity,decommissioned host,,145,180.00
+ORB,install,I005107,listings,decommissioned host,,199,180.00
+ORB,install,I005125,analytics,decommissioned host,,322,180.00
+ORB,install,I005147,listings,decommissioned host,,178,180.00
+ORB,install,I005166,payments,decommissioned host,,120,180.00
+ORB,install,I005216,identity,decommissioned host,,211,180.00
+ORB,install,I005226,messaging,decommissioned host,,261,180.00
+QIDE,named_user,U20016,Checkout,inactive,2026-07-16,137,499.00
+QIDE,named_user,U20018,Media,inactive,2026-05-21,193,499.00
+QIDE,named_user,U20024,Identity,inactive,2026-04-10,234,499.00
+QIDE,named_user,U20054,Data Platform,inactive,2026-07-21,132,499.00
+QIDE,named_user,U20057,Data Platform,inactive,2026-05-01,213,499.00
+QIDE,named_user,U20064,Listings,inactive,2026-05-01,213,499.00
+QIDE,named_user,U20073,Data Platform,inactive,2026-02-12,291,499.00
+QIDE,named_user,U20075,Payments,inactive,2026-04-28,216,499.00
+QIDE,named_user,U20083,Checkout,inactive,2026-02-24,279,499.00
+QIDE,named_user,U20091,Seller,inactive,2026-03-05,270,499.00
+QIDE,named_user,U20097,Identity,inactive,2026-06-26,157,499.00
+QIDE,named_user,U20100,Identity,inactive,2026-05-25,189,499.00
+QIDE,named_user,U20117,Seller,inactive,2026-06-18,165,499.00
+QIDE,named_user,U20123,Seller,inactive,2026-02-19,284,499.00
+QIDE,named_user,U20125,Listings,inactive,2026-05-13,201,499.00
+QIDE,named_user,U20126,Media,inactive,2026-06-12,171,499.00
+QIDE,named_user,U20127,Seller,inactive,2026-05-19,195,499.00
+QIDE,named_user,U20133,Payments,inactive,2026-05-20,194,499.00
+QIDE,named_user,U20135,Data Platform,inactive,2026-04-03,241,499.00
+QIDE,named_user,U20138,Seller,inactive,2026-04-03,241,499.00
+QIDE,named_user,U20144,Listings,inactive,2026-05-11,203,499.00
+QIDE,named_user,U20145,Data Platform,inactive,2026-06-19,164,499.00
+QIDE,named_user,U20161,Search,inactive,2026-06-12,171,499.00
+QIDE,named_user,U20169,Data Platform,inactive,2026-02-11,292,499.00
+QIDE,named_user,U20171,Seller,inactive,2026-05-21,193,499.00
+QIDE,named_user,U20172,Listings,inactive,2026-05-15,199,499.00
+QIDE,named_user,U20174,Data Platform,inactive,2026-08-20,102,499.00
+QIDE,named_user,U20181,Listings,inactive,2026-03-17,258,499.00
+QIDE,named_user,U20187,Comms,inactive,2026-03-11,264,499.00
+QIDE,named_user,U20190,Identity,inactive,2026-08-14,108,499.00
+QIDE,named_user,U20192,Media,inactive,2026-07-08,145,499.00
+QIDE,named_user,U20201,Identity,inactive,2026-06-23,160,499.00
+QIDE,named_user,U20203,Identity,inactive,2026-02-25,278,499.00
+QIDE,named_user,U20204,Identity,inactive,2026-02-06,297,499.00
+QIDE,named_user,U20207,Comms,inactive,2026-02-06,297,499.00
+QIDE,named_user,U20214,Media,inactive,2026-06-17,166,499.00
+QIDE,named_user,U20218,Listings,inactive,2026-08-03,119,499.00
+QIDE,named_user,U20224,Checkout,inactive,2026-02-26,277,499.00
+QIDE,named_user,U20234,Checkout,inactive,2026-05-25,189,499.00
+QIDE,named_user,U20237,Listings,inactive,2026-04-09,235,499.00
+QIDE,named_user,U20239,Identity,inactive,2026-02-06,297,499.00
+QIDE,named_user,U20248,Listings,inactive,2026-04-02,242,499.00
+QIDE,named_user,U20258,Media,inactive,2026-05-18,196,499.00
+QIDE,named_user,U20259,Checkout,inactive,2026-03-12,263,499.00
+QIDE,named_user,U20260,Seller,inactive,2026-06-26,157,499.00
+QIDE,named_user,U20261,Checkout,inactive,2026-08-26,96,499.00
+QIDE,named_user,U20266,Comms,inactive,2026-08-17,105,499.00
+QIDE,named_user,U20275,Search,inactive,2026-06-02,181,499.00
+QIDE,named_user,U20278,Seller,inactive,2026-08-06,116,499.00
+QIDE,named_user,U20281,Identity,inactive,2026-05-25,189,499.00
+QIDE,named_user,U20290,Payments,inactive,2026-05-11,203,499.00
+QIDE,named_user,U20313,Comms,inactive,2026-06-05,178,499.00
+QIDE,named_user,U20331,Identity,inactive,2026-02-27,276,499.00
+QIDE,named_user,U20335,Media,inactive,2026-06-29,154,499.00
+QIDE,named_user,U20337,Listings,inactive,2026-05-21,193,499.00
+QIDE,named_user,U20340,Media,inactive,2026-04-23,221,499.00
+QIDE,named_user,U20344,Search,inactive,2026-08-03,119,499.00
+QIDE,named_user,U20371,Media,inactive,2026-07-23,130,499.00
+QIDE,named_user,U20373,Seller,inactive,2026-07-15,138,499.00
+QIDE,named_user,U20378,Data Platform,inactive,2026-07-17,136,499.00
+QIDE,named_user,U20381,Search,inactive,2026-08-05,117,499.00
+QIDE,named_user,U20391,Search,inactive,2026-07-07,146,499.00
+QIDE,named_user,U20394,Identity,inactive,2026-07-24,129,499.00
+QIDE,named_user,U20400,Search,inactive,2026-02-19,284,499.00
+QIDE,named_user,U20401,Checkout,inactive,2026-08-11,111,499.00
+QIDE,named_user,U20406,Payments,inactive,2026-02-16,287,499.00
+QIDE,named_user,U20419,Comms,inactive,2026-08-25,97,499.00
+QIDE,named_user,U20422,Seller,inactive,2026-04-28,216,499.00
+QIDE,named_user,U20423,Data Platform,inactive,2026-04-17,227,499.00
+QIDE,named_user,U20424,Listings,inactive,2026-07-15,138,499.00
+QIDE,named_user,U20430,Checkout,inactive,2026-03-10,265,499.00
+QIDE,named_user,U20436,Seller,inactive,2026-04-20,224,499.00
+QIDE,named_user,U20448,Listings,inactive,2026-05-21,193,499.00
+QIDE,named_user,U20449,Search,inactive,2026-04-08,236,499.00
+QIDE,named_user,U20465,Data Platform,inactive,2026-08-11,111,499.00
+QIDE,named_user,U20472,Search,inactive,2026-08-17,105,499.00
+QIDE,named_user,U20480,Listings,inactive,2026-02-23,280,499.00
+QIDE,named_user,U20487,Seller,inactive,2026-07-27,126,499.00
+QIDE,named_user,U20494,Search,inactive,2026-05-27,187,499.00
+QIDE,named_user,U20505,Data Platform,inactive,2026-03-18,257,499.00
+QIDE,named_user,U20508,Search,inactive,2026-02-12,291,499.00
+QIDE,named_user,U20512,Comms,inactive,2026-02-06,297,499.00
+QIDE,named_user,U20513,Search,inactive,2026-02-19,284,499.00
+QIDE,named_user,U20515,Checkout,inactive,2026-02-25,278,499.00
+QIDE,named_user,U20516,Checkout,inactive,2026-03-19,256,499.00
+QIDE,named_user,U20517,Search,inactive,2026-02-12,291,499.00
+QIDE,named_user,U20518,Checkout,inactive,2026-03-26,249,499.00
+QIDE,named_user,U20522,Identity,inactive,2026-08-14,108,499.00
+QIDE,named_user,U20527,Seller,inactive,2026-06-25,158,499.00
+QIDE,named_user,U20534,Payments,inactive,2026-06-09,174,499.00
+QIDE,named_user,U20535,Data Platform,inactive,2026-06-11,172,499.00
+QIDE,named_user,U20539,Checkout,inactive,2026-02-05,298,499.00
+QIDE,named_user,U20540,Checkout,inactive,2026-07-09,144,499.00
+QIDE,named_user,U20543,Comms,inactive,2026-06-04,179,499.00
+QIDE,named_user,U20545,Checkout,inactive,2026-03-20,255,499.00
+QIDE,named_user,U20578,Data Platform,inactive,2026-05-06,208,499.00
+QIDE,named_user,U20581,Data Platform,inactive,2026-07-14,139,499.00
+QIDE,named_user,U20584,Checkout,inactive,2026-03-10,265,499.00
+QIDE,named_user,U20585,Comms,inactive,2026-03-02,273,499.00
+QIDE,named_user,U20590,Seller,inactive,2026-03-19,256,499.00
+QIDE,named_user,U20596,Search,inactive,2026-06-05,178,499.00
+QIDE,named_user,U20606,Payments,inactive,2026-05-22,192,499.00
+QIDE,named_user,U20611,Seller,inactive,2026-05-25,189,499.00
+QIDE,named_user,U20619,Data Platform,inactive,2026-03-18,257,499.00
+QIDE,named_user,U20624,Seller,inactive,2026-07-29,124,499.00
+QIDE,named_user,U20631,Checkout,inactive,2026-07-03,150,499.00
+QIDE,named_user,U20644,Data Platform,inactive,2026-07-20,133,499.00
+QIDE,named_user,U20651,Seller,inactive,2026-04-22,222,499.00
+QIDE,named_user,U20652,Checkout,inactive,2026-05-12,202,499.00
+QIDE,named_user,U20659,Listings,inactive,2026-05-13,201,499.00
+QIDE,named_user,U20687,Identity,inactive,2026-08-14,108,499.00
+QIDE,named_user,U20698,Search,inactive,2026-07-01,152,499.00
+QIDE,named_user,U20701,Identity,inactive,2026-03-03,272,499.00
+QIDE,named_user,U20707,Media,inactive,2026-02-23,280,499.00
+QIDE,named_user,U20708,Comms,inactive,2026-08-25,97,499.00
+QIDE,named_user,U20719,Payments,inactive,2026-08-25,97,499.00
+QIDE,named_user,U20727,Payments,inactive,2026-05-29,185,499.00
+QIDE,named_user,U20736,Checkout,inactive,2026-05-18,196,499.00
+QIDE,named_user,U20742,Media,inactive,2026-03-05,270,499.00
+QIDE,named_user,U20746,Data Platform,inactive,2026-07-21,132,499.00
+QIDE,named_user,U20749,Media,inactive,2026-06-19,164,499.00
+QIDE,named_user,U20753,Data Platform,inactive,2026-06-02,181,499.00
+QIDE,named_user,U20754,Search,inactive,2026-07-10,143,499.00
+QIDE,named_user,U20757,Listings,inactive,2026-03-27,248,499.00
+QIDE,named_user,U20764,Identity,inactive,2026-04-27,217,499.00
+QIDE,named_user,U20773,Identity,inactive,2026-06-22,161,499.00
+QIDE,named_user,U20783,Search,inactive,2026-08-12,110,499.00
+QIDE,named_user,U20785,Listings,inactive,2026-03-06,269,499.00
+QIDE,named_user,U20786,Listings,inactive,2026-03-20,255,499.00
+QIDE,named_user,U20790,Listings,inactive,2026-02-10,293,499.00
+QIDE,named_user,U20795,Search,inactive,2026-06-18,165,499.00
+QIDE,named_user,U20811,Checkout,inactive,2026-08-07,115,499.00
+QIDE,named_user,U20816,Data Platform,inactive,2026-05-28,186,499.00
+QIDE,named_user,U20823,Identity,inactive,2026-03-17,258,499.00
+QIDE,named_user,U20832,Comms,inactive,2026-05-12,202,499.00
+QIDE,named_user,U20843,Data Platform,inactive,2026-03-02,273,499.00
+QIDE,named_user,U20852,Identity,inactive,2026-03-23,252,499.00
+QIDE,named_user,U20857,Seller,inactive,2026-07-13,140,499.00
+QIDE,named_user,U20858,Identity,inactive,2026-04-10,234,499.00
+QIDE,named_user,U20860,Listings,inactive,2026-05-28,186,499.00
+QIDE,named_user,U20864,Data Platform,inactive,2026-07-09,144,499.00
+QIDE,named_user,U20876,Checkout,inactive,2026-03-19,256,499.00
+QIDE,named_user,U20879,Data Platform,inactive,2026-04-08,236,499.00
+QIDE,named_user,U20886,Checkout,inactive,2026-05-01,213,499.00
+QIDE,named_user,U20887,Search,inactive,2026-03-31,244,499.00
+QIDE,named_user,U20889,Seller,inactive,2026-08-21,101,499.00
+QIDE,named_user,U20893,Listings,inactive,2026-04-22,222,499.00
+QIDE,named_user,U20900,Comms,inactive,2026-03-17,258,499.00
+QIDE,named_user,U20913,Search,inactive,2026-08-12,110,499.00
+QIDE,named_user,U20925,Comms,inactive,2026-04-16,228,499.00
+QIDE,named_user,U20926,Listings,inactive,2026-05-21,193,499.00
+QIDE,named_user,U20943,Comms,inactive,2026-03-13,262,499.00
+QIDE,named_user,U20944,Checkout,inactive,2026-07-17,136,499.00
+QIDE,named_user,U20972,Checkout,inactive,2026-06-19,164,499.00
+QIDE,named_user,U20978,Data Platform,inactive,2026-02-06,297,499.00
+QIDE,named_user,U20981,Comms,inactive,2026-06-12,171,499.00
+QIDE,named_user,U20983,Checkout,inactive,2026-07-29,124,499.00
+QIDE,named_user,U20996,Comms,inactive,2026-05-01,213,499.00
+QIDE,named_user,U21005,Media,inactive,2026-03-06,269,499.00
+QIDE,named_user,U21006,Data Platform,inactive,2026-05-26,188,499.00
+QIDE,named_user,U21007,Identity,inactive,2026-04-16,228,499.00
+QIDE,named_user,U21031,Identity,inactive,2026-06-16,167,499.00
+QIDE,named_user,U21035,Listings,inactive,2026-08-21,101,499.00
+QIDE,named_user,U21036,Seller,inactive,2026-07-28,125,499.00
+QIDE,named_user,U21048,Payments,inactive,2026-07-02,151,499.00
+QIDE,named_user,U21052,Seller,inactive,2026-04-15,229,499.00
+QIDE,named_user,U21053,Data Platform,inactive,2026-08-07,115,499.00
+QIDE,named_user,U21056,Comms,inactive,2026-05-06,208,499.00
+QIDE,named_user,U21066,Listings,inactive,2026-08-10,112,499.00
+QIDE,named_user,U21068,Data Platform,inactive,2026-04-28,216,499.00
+QIDE,named_user,U21070,Media,inactive,2026-02-20,283,499.00
+QIDE,named_user,U21080,Seller,inactive,2026-02-18,285,499.00
+QIDE,named_user,U21084,Payments,inactive,2026-05-07,207,499.00
+QIDE,named_user,U21086,Payments,inactive,2026-06-12,171,499.00
+QIDE,named_user,U21090,Search,inactive,2026-02-06,297,499.00
+QIDE,named_user,U21095,Payments,inactive,2026-03-16,259,499.00
+QIDE,named_user,U21103,Checkout,inactive,2026-05-20,194,499.00
+QIDE,named_user,U21104,Search,inactive,2026-05-26,188,499.00
+QIDE,named_user,U21123,Comms,inactive,2026-06-12,171,499.00
+QIDE,named_user,U21132,Payments,inactive,2026-05-28,186,499.00
+QIDE,named_user,U21140,Comms,inactive,2026-04-02,242,499.00
+QIDE,named_user,U21141,Media,inactive,2026-06-18,165,499.00
+QIDE,named_user,U21148,Payments,inactive,2026-07-02,151,499.00
+QIDE,named_user,U21156,Search,inactive,2026-04-29,215,499.00
+QIDE,named_user,U21159,Seller,inactive,2026-05-08,206,499.00
+QIDE,named_user,U21160,Checkout,inactive,2026-07-10,143,499.00
+QIDE,named_user,U21165,Payments,inactive,2026-03-27,248,499.00
+QIDE,named_user,U21168,Comms,inactive,2026-03-12,263,499.00
+QIDE,named_user,U21169,Checkout,inactive,2026-04-01,243,499.00
+QIDE,named_user,U21179,Checkout,inactive,2026-03-26,249,499.00
+QIDE,named_user,U21180,Payments,inactive,2026-05-29,185,499.00
+QIDE,named_user,U21182,Search,inactive,2026-06-09,174,499.00
+QIDE,named_user,U21189,Listings,inactive,2026-04-14,230,499.00
+QIDE,named_user,U21190,Seller,inactive,2026-08-14,108,499.00
+QIDE,named_user,U21198,Media,inactive,2026-06-18,165,499.00
+QIDE,named_user,U21200,Media,inactive,2026-08-04,118,499.00
+QIDE,named_user,U21208,Payments,inactive,2026-05-13,201,499.00
+QIDE,named_user,U21223,Comms,inactive,2026-07-03,150,499.00
+QIDE,named_user,U21228,Payments,inactive,2026-06-05,178,499.00
+QIDE,named_user,U21247,Listings,inactive,2026-08-14,108,499.00
+QIDE,named_user,U21249,Seller,inactive,2026-04-07,237,499.00
+QIDE,named_user,U21251,Media,inactive,2026-08-14,108,499.00
+QIDE,named_user,U21258,Listings,inactive,2026-05-20,194,499.00
+QIDE,named_user,U21259,Checkout,inactive,2026-07-20,133,499.00
+QIDE,named_user,U21261,Listings,inactive,2026-07-16,137,499.00
+QIDE,named_user,U21265,Search,inactive,2026-02-13,290,499.00
+QIDE,named_user,U21272,Listings,inactive,2026-06-19,164,499.00
+QIDE,named_user,U21275,Identity,inactive,2026-05-13,201,499.00
+QIDE,named_user,U21278,Payments,inactive,2026-02-04,299,499.00
+QIDE,named_user,U21280,Data Platform,inactive,2026-02-27,276,499.00
+QIDE,named_user,U21287,Listings,inactive,2026-03-26,249,499.00
+QIDE,named_user,U21292,Media,inactive,2026-07-29,124,499.00
+QIDE,named_user,U21299,Comms,inactive,2026-04-27,217,499.00
+QIDE,named_user,U21302,Listings,inactive,2026-06-19,164,499.00
+QIDE,named_user,U21310,Data Platform,inactive,2026-02-25,278,499.00
+QIDE,named_user,U21314,Seller,inactive,2026-02-05,298,499.00
+QIDE,named_user,U21315,Identity,inactive,2026-05-11,203,499.00
+QIDE,named_user,U21336,Identity,inactive,2026-08-07,115,499.00
+QIDE,named_user,U21352,Checkout,inactive,2026-02-24,279,499.00
+QIDE,named_user,U21354,Data Platform,inactive,2026-04-30,214,499.00
+QIDE,named_user,U21355,Data Platform,inactive,2026-08-21,101,499.00
+QIDE,named_user,U21378,Data Platform,inactive,2026-03-25,250,499.00
+QIDE,named_user,U21383,Payments,inactive,2026-04-22,222,499.00
+QIDE,named_user,U21393,Payments,inactive,2026-02-06,297,499.00
+QIDE,named_user,U21394,Comms,inactive,2026-08-05,117,499.00
+QIDE,named_user,U21401,Data Platform,inactive,2026-04-16,228,499.00
+QIDE,named_user,U21411,Checkout,inactive,2026-03-11,264,499.00
+QIDE,named_user,U21414,Seller,inactive,2026-05-27,187,499.00
+QIDE,named_user,U21420,Payments,inactive,2026-03-09,266,499.00
+QIDE,named_user,U21426,Seller,inactive,2026-08-17,105,499.00
+QIDE,named_user,U21430,Search,inactive,2026-08-07,115,499.00
+QIDE,named_user,U21433,Comms,inactive,2026-04-17,227,499.00
+QIDE,named_user,U21436,Listings,inactive,2026-06-05,178,499.00
+QIDE,named_user,U21438,Identity,inactive,2026-03-26,249,499.00
+QIDE,named_user,U21466,Identity,inactive,2026-06-11,172,499.00
+QIDE,named_user,U21480,Data Platform,inactive,2026-06-08,175,499.00
+QIDE,named_user,U21487,Listings,inactive,2026-03-03,272,499.00
+QIDE,named_user,U21488,Identity,inactive,2026-08-24,98,499.00
+QIDE,named_user,U21489,Search,inactive,2026-03-31,244,499.00
+QIDE,named_user,U21492,Checkout,inactive,2026-08-06,116,499.00
+QIDE,named_user,U21493,Search,inactive,2026-03-23,252,499.00
+QIDE,named_user,U21495,Identity,inactive,2026-06-29,154,499.00
+QIDE,named_user,U21500,Identity,inactive,2026-08-13,109,499.00
+QIDE,named_user,U21515,Media,inactive,2026-05-08,206,499.00
+QIDE,named_user,U21522,Listings,inactive,2026-03-13,262,499.00
+QIDE,named_user,U21527,Payments,inactive,2026-05-14,200,499.00
+QIDE,named_user,U21528,Identity,inactive,2026-05-21,193,499.00
+QIDE,named_user,U21532,Search,inactive,2026-03-23,252,499.00
+QIDE,named_user,U21536,Media,inactive,2026-08-10,112,499.00
+QIDE,named_user,U21549,Comms,inactive,2026-08-19,103,499.00
+QIDE,named_user,U21556,Comms,inactive,2026-05-20,194,499.00
+QIDE,named_user,U21564,Checkout,inactive,2026-02-10,293,499.00
+QIDE,named_user,U21566,Identity,inactive,2026-04-28,216,499.00
+QIDE,named_user,U21576,Checkout,inactive,2026-04-09,235,499.00
+QIDE,named_user,U21583,Listings,inactive,2026-05-12,202,499.00
+QIDE,named_user,U21587,Identity,inactive,2026-05-26,188,499.00
+QIDE,named_user,U21594,Data Platform,inactive,2026-03-11,264,499.00
+QIDE,named_user,U21600,Seller,inactive,2026-03-13,262,499.00
+QIDE,named_user,U21602,Listings,inactive,2026-08-07,115,499.00
+QIDE,named_user,U21606,Media,inactive,2026-06-12,171,499.00
+QIDE,named_user,U21611,Data Platform,inactive,2026-06-09,174,499.00
+QIDE,named_user,U21620,Comms,inactive,2026-04-14,230,499.00
+QIDE,named_user,U21625,Data Platform,inactive,2026-02-13,290,499.00
+QIDE,named_user,U21636,Data Platform,inactive,2026-04-27,217,499.00
+QIDE,named_user,U21637,Listings,inactive,2026-03-06,269,499.00
+QIDE,named_user,U21651,Search,inactive,2026-03-19,256,499.00
+QIDE,named_user,U21658,Search,inactive,2026-07-09,144,499.00
+QIDE,named_user,U21662,Identity,inactive,2026-03-13,262,499.00
+QIDE,named_user,U21664,Search,inactive,2026-02-03,300,499.00
+QIDE,named_user,U21667,Payments,inactive,2026-04-10,234,499.00
+QIDE,named_user,U21670,Checkout,inactive,2026-05-22,192,499.00
+QIDE,named_user,U21671,Search,inactive,2026-08-18,104,499.00
+QIDE,named_user,U21673,Payments,inactive,2026-08-07,115,499.00
+QIDE,named_user,U21676,Media,inactive,2026-07-06,147,499.00
+QIDE,named_user,U21700,Payments,inactive,2026-02-13,290,499.00
+QIDE,named_user,U21704,Identity,inactive,2026-03-20,255,499.00
+QIDE,named_user,U21707,Listings,inactive,2026-03-03,272,499.00
+QIDE,named_user,U21711,Search,inactive,2026-07-06,147,499.00
+QIDE,named_user,U21712,Identity,inactive,2026-03-18,257,499.00
+QIDE,named_user,U21715,Checkout,inactive,2026-07-31,122,499.00
+QIDE,named_user,U21717,Seller,inactive,2026-07-01,152,499.00
+QIDE,named_user,U21722,Comms,inactive,2026-02-09,294,499.00
+QIDE,named_user,U21725,Seller,inactive,2026-05-27,187,499.00
+QIDE,named_user,U21742,Identity,inactive,2026-02-23,280,499.00
+QIDE,named_user,U21748,Seller,inactive,2026-08-14,108,499.00
+QIDE,named_user,U21757,Search,inactive,2026-07-01,152,499.00
+QIDE,named_user,U21758,Media,inactive,2026-02-04,299,499.00
+QIDE,named_user,U21762,Payments,inactive,2026-04-24,220,499.00
+QIDE,named_user,U21770,Media,inactive,2026-04-17,227,499.00
+QIDE,named_user,U21774,Data Platform,inactive,2026-06-12,171,499.00
+QIDE,named_user,U21779,Payments,inactive,2026-06-17,166,499.00
+QIDE,named_user,U20060,Comms,leaver,2026-06-05,178,499.00
+QIDE,named_user,U20079,Checkout,leaver,2026-08-14,108,499.00
+QIDE,named_user,U20178,Checkout,leaver,2026-01-28,306,499.00
+QIDE,named_user,U20194,Seller,leaver,2026-05-05,209,499.00
+QIDE,named_user,U20250,Search,leaver,2026-07-09,144,499.00
+QIDE,named_user,U20311,Search,leaver,2026-01-28,306,499.00
+QIDE,named_user,U20312,Checkout,leaver,2026-02-05,298,499.00
+QIDE,named_user,U20339,Checkout,leaver,2026-06-25,158,499.00
+QIDE,named_user,U20389,Payments,leaver,2026-02-06,297,499.00
+QIDE,named_user,U20440,Listings,leaver,2026-08-07,115,499.00
+QIDE,named_user,U20478,Comms,leaver,2026-02-20,283,499.00
+QIDE,named_user,U20493,Comms,leaver,2026-01-21,313,499.00
+QIDE,named_user,U20496,Search,leaver,2026-04-22,222,499.00
+QIDE,named_user,U20502,Comms,leaver,2026-07-21,132,499.00
+QIDE,named_user,U20507,Payments,leaver,2026-02-23,280,499.00
+QIDE,named_user,U20580,Seller,leaver,2026-03-03,272,499.00
+QIDE,named_user,U20587,Media,leaver,2026-01-05,329,499.00
+QIDE,named_user,U20672,Data Platform,leaver,2026-07-28,125,499.00
+QIDE,named_user,U20674,Data Platform,leaver,2026-06-19,164,499.00
+QIDE,named_user,U20765,Comms,leaver,2026-07-02,151,499.00
+QIDE,named_user,U20779,Payments,leaver,2026-07-28,125,499.00
+QIDE,named_user,U20806,Media,leaver,2026-03-26,249,499.00
+QIDE,named_user,U20807,Seller,leaver,2026-06-15,168,499.00
+QIDE,named_user,U20840,Identity,leaver,2026-01-09,325,499.00
+QIDE,named_user,U20899,Listings,leaver,2026-01-05,329,499.00
+QIDE,named_user,U20955,Identity,leaver,2026-02-18,285,499.00
+QIDE,named_user,U20979,Listings,leaver,2026-01-16,318,499.00
+QIDE,named_user,U21009,Comms,leaver,2026-01-16,318,499.00
+QIDE,named_user,U21011,Comms,leaver,2026-05-15,199,499.00
+QIDE,named_user,U21026,Payments,leaver,2026-04-07,237,499.00
+QIDE,named_user,U21034,Data Platform,leaver,2026-05-26,188,499.00
+QIDE,named_user,U21049,Media,leaver,2026-05-04,210,499.00
+QIDE,named_user,U21088,Data Platform,leaver,2026-03-25,250,499.00
+QIDE,named_user,U21129,Seller,leaver,2026-08-21,101,499.00
+QIDE,named_user,U21134,Data Platform,leaver,2026-01-09,325,499.00
+QIDE,named_user,U21143,Listings,leaver,2026-06-30,153,499.00
+QIDE,named_user,U21146,Seller,leaver,2026-03-12,263,499.00
+QIDE,named_user,U21157,Identity,leaver,2026-06-05,178,499.00
+QIDE,named_user,U21205,Listings,leaver,2026-03-19,256,499.00
+QIDE,named_user,U21209,Listings,leaver,2026-07-09,144,499.00
+QIDE,named_user,U21293,Comms,leaver,2026-02-11,292,499.00
+QIDE,named_user,U21311,Search,leaver,2026-07-08,145,499.00
+QIDE,named_user,U21319,Search,leaver,2026-03-20,255,499.00
+QIDE,named_user,U21324,Checkout,leaver,2026-05-08,206,499.00
+QIDE,named_user,U21326,Seller,leaver,2026-02-13,290,499.00
+QIDE,named_user,U21349,Identity,leaver,2026-01-16,318,499.00
+QIDE,named_user,U21367,Data Platform,leaver,2026-05-05,209,499.00
+QIDE,named_user,U21384,Payments,leaver,2026-01-13,321,499.00
+QIDE,named_user,U21388,Data Platform,leaver,2026-07-01,152,499.00
+QIDE,named_user,U21403,Comms,leaver,2026-01-08,326,499.00
+QIDE,named_user,U21431,Listings,leaver,2026-03-26,249,499.00
+QIDE,named_user,U21459,Search,leaver,2026-07-02,151,499.00
+QIDE,named_user,U21467,Search,leaver,2026-04-17,227,499.00
+QIDE,named_user,U21550,Identity,leaver,2026-04-30,214,499.00
+QIDE,named_user,U21567,Seller,leaver,2026-02-02,301,499.00
+QIDE,named_user,U21588,Data Platform,leaver,2026-02-19,284,499.00
+QIDE,named_user,U21605,Data Platform,leaver,2026-05-20,194,499.00
+QIDE,named_user,U21617,Payments,leaver,2026-08-17,105,499.00
+QIDE,named_user,U21618,Listings,leaver,2026-01-16,318,499.00
+QIDE,named_user,U21638,Comms,leaver,2026-04-03,241,499.00
+QIDE,named_user,U21660,Search,leaver,2026-04-13,231,499.00
+QIDE,named_user,U21718,Search,leaver,2026-04-14,230,499.00
+QIDE,named_user,U21753,Search,leaver,2026-04-21,223,499.00

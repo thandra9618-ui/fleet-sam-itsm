@@ -1,0 +1,20 @@
+# Fictional company and products. All data synthetic.
+company: Northwind Commerce (fictional)
+as_at: 2026-11-30
+history_start: 2025-12-01
+mysql: {host: 127.0.0.1, port: 3306, user: fleet, password: fleet, database: fleet}
+
+products:   # licence metric drives how consumption is counted
+  VDB:  {name: Vectra DB Enterprise, vendor: Vectra Software, metric: per_core, core_factor: 0.5, unit_cost_eur: 9500, eos_versions: ["11"], free_nonprod: true}
+  ORB:  {name: Orbit Monitoring Agent, vendor: Orbit Labs, metric: per_host, unit_cost_eur: 180, eos_versions: [], free_nonprod: false}
+  QIDE: {name: Quill IDE Pro, vendor: Quill Tools, metric: named_user, unit_cost_eur: 499, eos_versions: [], free_nonprod: true}
+  ATL:  {name: Atlas Analytics Server, vendor: Atlas Data, metric: per_host, unit_cost_eur: 2400, eos_versions: ["4"], free_nonprod: false}
+  HLX:  {name: Helix Linux Support, vendor: Helix OS, metric: per_host, unit_cost_eur: 350, eos_versions: ["7"], free_nonprod: false}
+  CNF:  {name: Conflux Wiki, vendor: Conflux, metric: named_user, unit_cost_eur: 72, eos_versions: [], free_nonprod: true}
+
+policy:
+  unused_days: 90            # installed / assigned but no use in 90 days = reclaim candidate
+  renewal_window_days: 180
+  renewal_buffer: 0.05       # keep 5% headroom above post-reclaim consumption
+  repeat_incident_days: 30
+  mttr_sla_hours: {P1: 4, P2: 8, P3: 72, P4: 168}

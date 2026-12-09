@@ -1,0 +1,26 @@
+{% extends "base.html" %}{% block body %}
+<h1>Change, incident and problem management</h1>
+<p class="sub">{{ "{:,}".format(cm.n) }} changes and 12 months of incidents. Models are refit nightly.</p>
+<div class="grid2">
+  <div class="card"><b>What drives failed changes (logistic regression, odds ratios)</b>{{ or_chart|safe }}
+    <table><tr><th>Factor</th><th class="r">Odds ratio</th><th class="r">95% CI</th></tr>
+    {% for t in cm.terms %}<tr><td>{{ t.factor }}</td><td class="r">{{ "%.2f"|format(t.odds_ratio) }}</td><td class="r">{{ t.ci_low }}–{{ t.ci_high }}</td></tr>{% endfor %}</table>
+    <p class="note">Baseline: standard, small, not peer-reviewed, not Friday after 15:00. An odds ratio under 1 lowers the risk (peer review).</p></div>
+  <div class="card"><b>Change failure rate by type</b>
+    <table><tr><th>Type</th><th class="r">Changes</th><th class="r">Failure rate</th></tr>
+    {% for r in cfr_by %}<tr><td>{{ r.change_type }}</td><td class="r">{{ "{:,}".format(r.changes|int) }}</td><td class="r">{{ r.cfr }}%</td></tr>{% endfor %}</table>
+    <h2>MTTR and SLA by priority</h2>
+    <table><tr><th>Priority</th><th class="r">Incidents</th><th class="r">MTTR (h)</th><th class="r">Within SLA</th></tr>
+    {% for r in mttr %}<tr><td>{{ r.priority }}</td><td class="r">{{ "{:,}".format(r.incidents) }}</td><td class="r">{{ r.mttr_hours }}</td>
+    <td class="r {{ 'bad' if r.within_sla_pct < 75 }}">{{ r.within_sla_pct }}%</td></tr>{% endfor %}</table></div>
+</div>
+<div class="card"><b>Did the PRB0001 fix work? checkout-api P2 application incidents per week</b>{{ its_chart|safe }}
+<p class="note">Poisson interrupted time series. Weekly mean {{ "%.2f"|format(pf.mean_weekly_pre) }} before the 15 Sep fix, {{ "%.2f"|format(pf.mean_weekly_post) }} after:
+rate ratio {{ "%.2f"|format(pf.level_rate_ratio) }} (95% CI {{ "%.2f"|format(pf.rr_ci[0]) }}–{{ "%.2f"|format(pf.rr_ci[1]) }}, p={{ "%.3f"|format(pf.p_value) }}).
+Pre-fix trend flat (p={{ "%.2f"|format(pf.pre_trend_p) }}), dispersion {{ "%.2f"|format(pf.dispersion) }}. With only {{ pf.weeks_post }} post-fix weeks a segmented model that also fits slope change
+is too noisy to confirm (p={{ "%.2f"|format(pf.segmented_p) }}); recheck in Q1.</p></div>
+<div class="card"><b>End-of-support software and incidents</b>
+<p>Active Atlas Analytics hosts on end-of-support 4.x had {{ "%.2f"|format(eos.rate_eos) }} incidents per host-year against {{ "%.2f"|format(eos.rate_supported) }} on supported 5.x:
+rate ratio {{ "%.2f"|format(eos.rate_ratio) }} (95% CI {{ "%.2f"|format(eos.ci[0]) }}–{{ "%.2f"|format(eos.ci[1]) }}), about {{ "%.0f"|format(eos.excess_incidents_per_year) }} excess incidents a year across {{ eos.hosts_eos }} hosts.</p>
+<p class="note">Observational: 4.x hosts may also be older or busier. Treat as a strong reason to prioritise upgrades, not as proof each upgrade removes 1.3 incidents.</p></div>
+{% endblock %}

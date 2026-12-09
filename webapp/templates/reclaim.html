@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% block body %}
+<h1>Reclaim list</h1>
+<p class="sub">Seats and agents to harvest: leavers, users idle 90+ days, and agents still registered on decommissioned hosts.</p>
+<form method="get" class="card" style="display:flex;gap:10px;align-items:center">
+  <label>Product <select name="product"><option value="">All</option>{% for p in prods %}<option {{ 'selected' if p==product }}>{{ p }}</option>{% endfor %}</select></label>
+  <button>Filter</button> <a href="/export/reclaim_candidates.csv">Download all as CSV</a>
+</form>
+<div class="card"><table>
+<tr><th>Product</th><th>Kind</th><th>Subject</th><th>Team / service</th><th>Reason</th><th>Last used</th><th class="r">Days</th><th class="r">€ a year</th></tr>
+{% for r in rows %}<tr><td>{{ r.product_code }}</td><td>{{ r.kind }}</td><td>{{ r.subject_id }}</td><td>{{ r.team }}</td><td>{{ r.reason }}</td>
+<td>{{ r.last_used or '—' }}</td><td class="r">{{ r.days_since_use if r.days_since_use is not none else '—' }}</td><td class="r">{{ "{:,.0f}".format(r.unit_cost_eur) }}</td></tr>{% endfor %}
+</table><p class="note">Showing up to 500 rows, longest unused first.</p></div>
+{% endblock %}
